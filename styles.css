@@ -25,6 +25,8 @@
     --card-bg: rgba(255,255,255,0.04);
     --card-border: rgba(255,255,255,0.1);
     --surface-dark: #0D0F0C;
+    /* 案例大图展示台底色：比页面底色(#0b0b10)亮一档，让图「浮」在一块浅一点的板上 */
+    --gallery-stage: #151518;
     
     /* 主题色渐变 */
     --secondary-light-grad: #e0ff70;
@@ -2730,6 +2732,7 @@ html {
 /* ==================== */
 .project-hero {
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
     position: relative;
@@ -2765,7 +2768,15 @@ html {
     flex-direction: column;
     gap: 1rem;
     height: 100%;
-    justify-content: space-between;
+    justify-content: center;
+}
+
+/* 分类标签 + 关键词标签同一行；标签不再压到标题下面占一整段高度 */
+.project-hero-meta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
 }
 
 .project-hero-top {
@@ -2821,6 +2832,19 @@ html {
     align-items: stretch;
 }
 
+/* hero 整栏下面的分隔线：与内容左右边界对齐，两端淡出，不抢标题 */
+.hero-rule {
+    width: calc(100% - 80px);
+    max-width: 1600px;
+    height: 1px;
+    margin: 2.5rem auto 0;
+    background: linear-gradient(90deg,
+        rgba(255, 255, 255, 0) 0%,
+        rgba(255, 255, 255, 0.12) 12%,
+        rgba(255, 255, 255, 0.12) 88%,
+        rgba(255, 255, 255, 0) 100%);
+}
+
 .project-overview {
     display: flex;
     flex-direction: column;
@@ -2846,7 +2870,7 @@ html {
 }
 
 .project-content {
-    padding: 5rem 0 12rem;
+    padding: 0 0 12rem;
     position: relative;
 }
 
@@ -2944,9 +2968,20 @@ html {
     border-radius: 10px;
     transition: all 0.3s ease;
     color: var(--text-primary);
-    min-width: 180px;
+    min-width: 0;
     max-width: 220px;
-    flex-shrink: 0;
+    flex: 0 1 auto;
+    white-space: nowrap;
+}
+
+/* 标题单行：超长一律省略号，不折行（折行会把按钮撑成两行，很难看） */
+.project-nav-link .pn-title {
+    font-weight: 600;
+    font-size: 0.9rem;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
 }
 
 .project-nav-link:hover {
@@ -2967,17 +3002,6 @@ html {
 
 .project-nav-link.next:hover {
     transform: translateX(3px);
-}
-
-.project-nav-link span:first-child {
-    font-size: 0.7rem;
-    color: var(--text-secondary);
-    text-transform: uppercase;
-}
-
-.project-nav-link span:last-child {
-    font-weight: 600;
-    font-size: 0.9rem;
 }
 
 .back-btn {
@@ -3006,6 +3030,13 @@ html {
         padding: 0 20px;
     }
 
+    /* 左右留白只由容器给一份；hero 自带 40px 会跟它叠成 60px，
+       窄屏上显得两边空一大截（手机版尤甚）。这里让 hero 只管上下 */
+    .project-hero {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
     /* 窄屏 gap 2rem，抵 0.5rem → 面包屑到内容仍是 24px */
     .project-hero-container > .breadcrumb {
         margin-bottom: -0.5rem;
@@ -3017,15 +3048,15 @@ html {
 }
 
 @media (max-width: 768px) {
+    /* 手机版左右只留 12px：再窄卡片边框会贴到屏边被裁成半个圆角 */
     .project-hero {
-        padding: 100px 20px 3rem;
+        padding: 100px 12px 3rem;
         min-height: auto;
     }
-    
+
     .project-hero-container {
         padding: 0;
     }
-    
     .project-hero h1 {
         font-size: 2rem;
     }
@@ -3040,7 +3071,7 @@ html {
 
     /* 手机端导航卡片改为文档流展示，收窄原为 PC 浮窗预留的底部留白 */
     .project-content {
-        padding: 3rem 0 2rem;
+        padding: 0 0 2rem;
     }
 
     .project-nav-card {
@@ -5427,7 +5458,7 @@ img.loaded {
     display: flex;
     align-items: center;
     justify-content: center;
-    background: var(--primary);
+    background: var(--gallery-stage);
     transition: transform 0.2s ease-out;
     position: relative;
 }
@@ -5437,7 +5468,7 @@ img.loaded {
     width: 100%;
     height: 100%;
     object-fit: contain;
-    background: var(--primary);
+    background: var(--gallery-stage);
     transition: opacity 0.3s ease;
 }
 
@@ -6460,6 +6491,186 @@ img {
     .social-qr-img {
         width: 170px;
         height: 170px;
+    }
+}
+
+/* ==================== */
+/* 案例详情 · 线上在售数据（2026-12-01）
+ * 位置：就在「项目概述」这张卡里面，作为卡内第二段（2026-12-01 老板定：
+ *      独立成带会劈开 hero 骨架、左轻右重；并进卡里则「有数据/没数据」两态骨架完全一致）。
+ * 段内三级：kicker 一行 → 各平台数字（不套内框，靠列距分开）→「数据截至」。
+ * 强调色只给日期前的小圆点，数字保持纯白。 */
+/* ==================== */
+.case-sales {
+    margin-top: 1.15rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--card-border);
+}
+
+.case-sales-bar {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 0;
+}
+
+.cs-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.cs-kicker {
+    font-size: 11px;
+    line-height: 1.4;
+    letter-spacing: 0.3px;
+    color: rgba(255, 255, 255, 0.45);
+    white-space: nowrap;
+}
+
+/* 单平台时不许撑满整行（auto-fit 的 1fr 会把一个格子拉成通栏，
+   数字跟着变大、权重压过概述本身）。改用 flex：最多各半，多出来的换行。 */
+.cs-cells {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px 1.5rem;
+}
+
+.cs-cell {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1 1 0;
+    max-width: calc(50% - .75rem);
+    min-width: 0;
+    padding: 10px 12px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.025);
+    text-decoration: none;
+    color: var(--text);
+    transition: border-color .2s ease, background .2s ease;
+}
+
+.cs-cell:hover {
+    border-color: rgba(200, 255, 62, 0.3);
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.cs-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.cs-plat {
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.cs-go {
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.32);
+    transition: color .2s ease, transform .2s ease;
+}
+
+.cs-cell:hover .cs-go {
+    color: var(--secondary);
+    transform: translate(2px, -2px);
+}
+
+.cs-val {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    column-gap: 4px;
+    row-gap: 3px;
+    color: rgba(255, 255, 255, 0.88);
+}
+
+/* 口径名（已售 / 评价 / 已拼）跟数字同一行，别只靠「件 / 条」一个字的差别 */
+.cs-metric {
+    font-size: 10.5px;
+    color: rgba(255, 255, 255, 0.45);
+    margin-right: 2px;
+}
+
+.cs-val b {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: 0.2px;
+    font-variant-numeric: tabular-nums;
+}
+
+.cs-val i {
+    font-style: normal;
+    font-size: 10.5px;
+    color: rgba(255, 255, 255, 0.42);
+}
+
+.cs-lbl {
+    font-size: 10.5px;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.4);
+}
+
+/* 副口径（评价数）跟在数字尾部，同一个基线，别再另起一行把块堆高 */
+.cs-extra {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 5px;
+    font-size: 10.5px;
+    color: rgba(255, 255, 255, 0.38);
+    white-space: nowrap;
+}
+
+.cs-sep {
+    color: rgba(255, 255, 255, 0.22);
+}
+
+.cs-stamp {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 10.5px;
+    color: rgba(255, 255, 255, 0.4);
+    white-space: nowrap;
+}
+
+/* 点给锚点就行，别再发光——辉光比数字本身还抢 */
+.cs-dot {
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: rgba(200, 255, 62, 0.75);
+}
+
+@media (max-width: 1024px) {
+    /* 单列时卡片通栏，两格仍并排；第三格起换行 */
+    .cs-cells {
+        gap: 12px 1rem;
+    }
+    .cs-cell {
+        max-width: calc(50% - .5rem);
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-rule {
+        width: calc(100% - 24px);
+        margin-top: 1.75rem;
+    }
+}
+
+@media (max-width: 480px) {
+    /* 手机上两列太挤，退成一列 */
+    .cs-cell {
+        flex-basis: 100%;
+        max-width: 100%;
     }
 }
 

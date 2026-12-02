@@ -32,6 +32,71 @@ const cfgSrc = fs.readFileSync(path.join(ROOT, 'js/config.js'), 'utf8');
 const siteConfig = new Function(cfgSrc + '\nreturn siteConfig;')();
 const seo = siteConfig.seo || {};
 
+/* ---------- 线上在售数据（case-sales.json）----------
+ * 案例详情页顶部那一条销售数据，只有一个数据源：仓库根的 case-sales.json。
+ * 页面不请求任何接口，数字在构建时写死进静态 HTML（跟本文件其它内容一个口径，爬虫可读）。
+ * 空态规则：文件缺失 / 没有这个 slug / visible 不是 true / items 为空 → 整条不渲染，
+ * 不出现「暂无数据」那种占位。 */
+let caseSales = {};
+try {
+    const salesPath = path.join(ROOT, 'case-sales.json');
+    if (fs.existsSync(salesPath)) {
+        const parsed = JSON.parse(fs.readFileSync(salesPath, 'utf8'));
+        caseSales = (parsed && parsed.cases) || {};
+    }
+} catch (e) {
+    console.warn('case-sales.json 读取失败，本次不渲染销售条（' + e.message + '）');
+}
+
+/* 生成页写盘：跟随已签出文件的换行符（本机 core.autocrlf=true，工作区里是 CRLF）。
+   不这么做，每次构建都会把 48 个页面标成「已修改」，其实只是换行符不同，
+   「随带提交」的文件清单会被灌满无关项。新页面则按平台默认。 */
+function writePage(abs, html) {
+    let crlf = process.platform === 'win32';
+    try {
+        const prev = fs.readFileSync(abs, 'utf8');
+        crlf = prev.indexOf('\r\n') !== -1;
+    } catch (e) { /* 文件还不存在 */ }
+    fs.writeFileSync(abs, crlf ? html.replace(/\r?\n/g, '\r\n') : html, 'utf8');
+}
+
+/* 返回 '' 或一整段 HTML；调用方靠「空串是否为零长度」保证没数据的页面一个字节都不变 */
+function salesBar(slug) {
+    const rec = caseSales[slug];
+    if (!rec || rec.visible !== true) return '';
+    const items = Array.isArray(rec.items)
+        ? rec.items.filter(it => it && it.platform && it.value != null && String(it.value).trim() !== '')
+        : [];
+    if (!items.length) return '';
+    const cells = items.map(it => {
+        /* 口径名必须跟数字同一行：只靠「件 / 条」一个字之差，读者分不清这格是销量还是评价。
+           销量与评价同权同样式 —— 京东不公开销量，评价数本身就是「确实卖出去了」的证据。 */
+        const metric = String(it.label || '').trim();
+        const note = String(it.extra || '').trim();
+        /* 评价数等副口径跟在数字同一行尾部（·分隔），不另起第三行——一行顶三行，
+           块才不「密密麻麻」；没有副口径就不出这个分隔点和空 span */
+        const extra = note
+            ? `<span class="cs-extra"><span class="cs-sep">·</span>${esc(note)}</span>`
+            : '';
+        return `                    <a class="cs-cell" href="${esc(it.url || '#')}" target="_blank" rel="noopener nofollow">
+                        <span class="cs-top"><span class="cs-plat">${esc(it.platform)}</span><span class="cs-go">↗</span></span>
+                        <span class="cs-val"><span class="cs-metric">${esc(metric)}</span><b>${esc(it.value)}</b><i>${esc(it.unit || '')}</i>${extra}</span>
+                    </a>`;
+    }).join('\n');
+    const stamp = rec.updated
+        ? `<span class="cs-stamp"><i class="cs-dot"></i>截至 ${esc(rec.updated)}</span>`
+        : '';
+    /* 「项目概述」卡里的第二段：有数据才出现，没数据的页面这张卡跟以前一模一样 */
+    return `<div class="case-sales">
+                    <div class="case-sales-bar">
+                        <div class="cs-head"><span class="cs-kicker">线上在售 · 真实可查</span>${stamp}</div>
+                        <div class="cs-cells">
+${cells}
+                        </div>
+                    </div>
+                </div>`;
+}
+
 /* ---------- 工具 ---------- */
 function esc(s) {
     return String(s == null ? '' : s)
@@ -292,6 +357,7 @@ function page(p, prev, next, related) {
 
     const tagsHtml = (p.tags || [])
         .map(t => `<span class="project-tag">${esc(t)}</span>`).join('');
+    const hasTags = Array.isArray(p.tags) && p.tags.length > 0;
 
     /* 展示方式必须按数据里的 displayStyle 分流（A 平铺 / B 主图+缩略图），
        不能统一成一种——47 个案例是 B，写死成 A 等于把它们的展示方式全改了 */
@@ -300,6 +366,22 @@ function page(p, prev, next, related) {
     const galleryHtml = isStyleB ? renderGalleryB(p, gallery) : renderGalleryA(p, gallery);
     const lightboxHtml = isStyleB ? LIGHTBOX_HTML : '';
     const galleryScript = isStyleB ? '<script src="js/gallery-b.js"></script>' : '';
+
+    /* 分类标签与关键词标签并排一行（老板 2026-12-01 定：标签别再堆在标题下面，
+       跟「包装设计」大标签同一行更省纵向空间）；没标签就连这个盒子都不出 */
+    const tagsRowHtml = hasTags
+        ? `<div class="project-tags">${tagsHtml}</div>`
+        : '';
+
+    /* 顶部销售条：没数据就是空串，模板里那一行的 ${salesBarHtml} 会被吃掉，不留空行 */
+    const salesBarHtml = salesBar(slug);
+
+    /* 副标题：真写过的才出这一行。数据里那批自动生成的套话与 description 一字不差，
+       渲染出来会和右边「项目概述」说同一句话，所以与 description 相同就当没有 */
+    const sub = (p.subtitle || '').trim();
+    const subtitleHtml = (sub && sub !== (p.description || '').trim())
+        ? `                <p class="project-subtitle">${esc(sub)}</p>`
+        : '';
 
     const relatedHtml = related.map(r =>
         `                        <a href="case/${esc(r.slug)}" class="case-item">
@@ -313,13 +395,14 @@ function page(p, prev, next, related) {
                         </a>`
     ).join('\n');
 
+    /* 箭头本身就是「上一个 / 下一个」的意思，不再重复放字；标题过长靠省略号截断，不许折成两行 */
     const prevLink = prev
-        ? `<a href="case/${esc(prev.slug)}" class="project-nav-link"><i class="fas fa-arrow-left"></i><span>上一个</span><span>${esc(prev.title)}</span></a>`
-        : `<a href="cases" class="project-nav-link disabled"><i class="fas fa-arrow-left"></i><span>上一个</span><span>--</span></a>`;
+        ? `<a href="case/${esc(prev.slug)}" class="project-nav-link"><i class="fas fa-arrow-left"></i><span class="pn-title">${esc(prev.title)}</span></a>`
+        : `<a href="cases" class="project-nav-link disabled"><i class="fas fa-arrow-left"></i><span class="pn-title">--</span></a>`;
 
     const nextLink = next
-        ? `<a href="case/${esc(next.slug)}" class="project-nav-link next"><span>下一个</span><span>${esc(next.title)}</span><i class="fas fa-arrow-right"></i></a>`
-        : `<a href="cases" class="project-nav-link next disabled"><span>下一个</span><span>--</span><i class="fas fa-arrow-right"></i></a>`;
+        ? `<a href="case/${esc(next.slug)}" class="project-nav-link next"><span class="pn-title">${esc(next.title)}</span><i class="fas fa-arrow-right"></i></a>`
+        : `<a href="cases" class="project-nav-link next disabled"><span class="pn-title">--</span><i class="fas fa-arrow-right"></i></a>`;
 
     return `<!DOCTYPE html>
 <html lang="zh-CN">
@@ -362,21 +445,24 @@ ${jsonLdHtml}
         </nav>
         <div class="project-hero-left">
             <div class="project-hero-top">
-                <span class="project-category">${esc(catName(p))}</span>
+                <div class="project-hero-meta">
+                    <span class="project-category">${esc(catName(p))}</span>
+                    ${tagsRowHtml}
+                </div>
                 <h1>${esc(p.title)}</h1>
-                <p class="project-subtitle">${esc(p.subtitle || '')}</p>
+${subtitleHtml}
             </div>
-            <div class="project-tags">${tagsHtml}</div>
         </div>
         <div class="project-hero-right">
             <div class="project-overview">
                 <h2>项目概述</h2>
                 <p>${esc(overview)}</p>
+${salesBarHtml}
             </div>
         </div>
     </div>
+    <div class="hero-rule"></div>
 </section>
-
 <section class="container">
     <div class="project-content">
         <div class="project-section" data-animate>
@@ -460,10 +546,9 @@ const ordered = [...list].sort((a, b) => (b.sortOrder || 0) - (a.sortOrder || 0)
 ordered.forEach((p, i) => {
     const prev = i > 0 ? ordered[i - 1] : null;
     const next = i < ordered.length - 1 ? ordered[i + 1] : null;
-    fs.writeFileSync(
+    writePage(
         path.join(outDir, p.slug + '.html'),
-        page(p, prev, next, relatedOf(p, ordered)),
-        'utf8'
+        page(p, prev, next, relatedOf(p, ordered))
     );
 });
 

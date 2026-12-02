@@ -1,0 +1,654 @@
+{
+    "_说明": "案例详情页顶部「线上在售」数据条的数据源。键 = case/<slug>.html 的 slug（也就是 js/data.js 里每个项目的 slug）。构建时由 build-static.js 读取并写进静态 HTML；页面本身不发任何请求。",
+    "_规则": [
+        "没有这个键、visible 不是 true、items 为空 —— 一律整条不渲染（不出现「暂无数据」）",
+        "label 必须写平台自己的原口径字眼（已售 / 月销 / 评价 / 已拼），不换算、不求和",
+        "value 照平台原样填（6.69万、8600+、1.2万），unit 只填单位（件 / 条）",
+        "updated 必填，前台显示「数据截至 YYYY-MM-DD」；四个平台抓取时间不同时，取这批里最旧的那天",
+        "source 只给后台看（auto / manual），前台不显示",
+        "京东不公开销量，只能挂评价数，label 写「评价」，extra 可以写「京东不公开销量」",
+        "改完跑 node build-static.js 才生效；线上由 ESA 每次 push 自动构建"
+    ],
+    "_示例": {
+        "some-case-slug": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "抖音商城",
+                    "label": "已售",
+                    "value": "6.69万",
+                    "unit": "件",
+                    "extra": "评价 5992",
+                    "url": "https://v.douyin.com/xxxx/",
+                    "source": "manual"
+                }
+            ]
+        }
+    },
+    "_临时演示": "下面这条是给老板看表现层用的示例：抖音的数字是 2026-12-01 实测抓到的真数据，京东那条是编的、前台已标「示例数据」。检查完把 cases 改回 {} 再 build 一次即可撤掉。",
+    "cases": {
+        "lamp-packaging-box": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "抖音商城",
+                    "label": "已售",
+                    "value": "6.69万",
+                    "unit": "件",
+                    "extra": "评价 5992",
+                    "url": "https://v.douyin.com/wpM_LIhVRZ0/"
+                },
+                {
+                    "platform": "京东",
+                    "label": "已售",
+                    "value": "8600+",
+                    "unit": "件",
+                    "extra": "评价 8600+",
+                    "url": "https://item.jd.com/10149688111955.html"
+                }
+            ]
+        },
+        "tongbabe-kids-conditioner": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "拼多多",
+                    "label": "已拼",
+                    "value": "3.1万+",
+                    "unit": "件",
+                    "extra": "",
+                    "url": "https://mobile.pinduoduo.com/goods.html?goods_id=1030679232135"
+                }
+            ]
+        },
+        "tongbabe-kids-cream": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "拼多多",
+                    "label": "已拼",
+                    "value": "3.1万+",
+                    "unit": "件",
+                    "extra": "",
+                    "url": "https://mobile.pinduoduo.com/goods.html?goods_id=1033002272838"
+                }
+            ]
+        },
+        "tongbabe-lanolin-cream": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "拼多多",
+                    "label": "已拼",
+                    "value": "1.8万+",
+                    "unit": "件",
+                    "extra": "",
+                    "url": "https://mobile.pinduoduo.com/goods.html?goods_id=1008813011696"
+                }
+            ]
+        },
+        "poemoon-men-intimate-wash": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "拼多多",
+                    "label": "已拼",
+                    "value": "647",
+                    "unit": "瓶",
+                    "extra": "",
+                    "url": "https://mobile.pinduoduo.com/goods.html?goods_id=983309154296"
+                }
+            ]
+        },
+        "poemoon-teen-toothpaste": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "拼多多",
+                    "label": "已拼",
+                    "value": "1.1万+",
+                    "unit": "件",
+                    "extra": "",
+                    "url": "https://mobile.pinduoduo.com/goods.html?goods_id=1010628575913"
+                },
+                {
+                    "platform": "京东",
+                    "label": "评价",
+                    "value": "1000+",
+                    "unit": "条",
+                    "extra": "",
+                    "url": "https://item.jd.com/100322257369.html"
+                },
+                {
+                    "platform": "拼多多",
+                    "label": "已拼",
+                    "value": "4290",
+                    "unit": "件",
+                    "extra": "山姆款",
+                    "url": "https://mobile.pinduoduo.com/goods.html?goods_id=985804040379"
+                }
+            ]
+        },
+        "poemoon-produce-wash": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "拼多多",
+                    "label": "已拼",
+                    "value": "10万+",
+                    "unit": "件",
+                    "extra": "",
+                    "url": "https://mobile.pinduoduo.com/goods.html?goods_id=800537245774"
+                },
+                {
+                    "platform": "京东",
+                    "label": "评价",
+                    "value": "5000+",
+                    "unit": "条",
+                    "extra": "",
+                    "url": "https://item.jd.com/10148945983020.html"
+                }
+            ]
+        },
+        "poemoon-underwear-detergent": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "拼多多",
+                    "label": "已拼",
+                    "value": "3.5万+",
+                    "unit": "瓶",
+                    "extra": "",
+                    "url": "https://mobile.pinduoduo.com/goods.html?goods_id=695604125383"
+                },
+                {
+                    "platform": "京东",
+                    "label": "评价",
+                    "value": "500+",
+                    "unit": "条",
+                    "extra": "",
+                    "url": "https://item.jd.com/10149175035725.html"
+                }
+            ]
+        },
+        "poemoon-drain-repellent": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "京东",
+                    "label": "评价",
+                    "value": "5000+",
+                    "unit": "条",
+                    "extra": "",
+                    "url": "https://item.jd.com/10160554744185.html"
+                }
+            ]
+        },
+        "poemoon-oxygen-bleach": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "京东",
+                    "label": "评价",
+                    "value": "5000+",
+                    "unit": "条",
+                    "extra": "",
+                    "url": "https://item.jd.com/100202811853.html"
+                }
+            ]
+        },
+        "poemoon-uniform-cleaner": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "京东",
+                    "label": "评价",
+                    "value": "2000+",
+                    "unit": "条",
+                    "extra": "",
+                    "url": "https://item.jd.com/10149182151003.html"
+                }
+            ]
+        },
+        "poemoon-ac-cleaner": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "京东",
+                    "label": "评价",
+                    "value": "1000+",
+                    "unit": "条",
+                    "extra": "",
+                    "url": "https://item.jd.com/10150892887635.html"
+                }
+            ]
+        },
+        "poemoon-sneaker-cleaner": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "京东",
+                    "label": "评价",
+                    "value": "1000+",
+                    "unit": "条",
+                    "extra": "",
+                    "url": "https://item.jd.com/100232915075.html"
+                }
+            ]
+        },
+        "poemoon-wool-detergent": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "京东",
+                    "label": "评价",
+                    "value": "5000+",
+                    "unit": "条",
+                    "extra": "",
+                    "url": "https://item.jd.com/100305976838.html"
+                }
+            ]
+        },
+        "poemoon-whitening-toothpaste": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "京东",
+                    "label": "评价",
+                    "value": "5000+",
+                    "unit": "条",
+                    "extra": "",
+                    "url": "https://item.jd.com/100323908806.html"
+                }
+            ]
+        },
+        "poemoon-disinfect-spray": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "京东",
+                    "label": "评价",
+                    "value": "5000+",
+                    "unit": "条",
+                    "extra": "",
+                    "url": "https://item.jd.com/100204287597.html"
+                }
+            ]
+        },
+        "poemoon-mothball": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "京东",
+                    "label": "评价",
+                    "value": "10万+",
+                    "unit": "条",
+                    "extra": "",
+                    "url": "https://item.jd.com/10149734094861.html"
+                }
+            ]
+        },
+        "poemoon-roach-bait": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "京东",
+                    "label": "评价",
+                    "value": "2万+",
+                    "unit": "条",
+                    "extra": "",
+                    "url": "https://item.jd.com/10149688111955.html"
+                }
+            ]
+        },
+        "gexing-scar-patch": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "京东",
+                    "label": "评价",
+                    "value": "1万+",
+                    "unit": "条",
+                    "extra": "",
+                    "url": "https://item.jd.com/100249462199.html"
+                }
+            ]
+        },
+        "gexing-mouthwash": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "京东",
+                    "label": "评价",
+                    "value": "2万+",
+                    "unit": "条",
+                    "extra": "",
+                    "url": "https://item.jd.com/100316754174.html"
+                }
+            ]
+        },
+        "gexing-scar-gel": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "京东",
+                    "label": "评价",
+                    "value": "1万+",
+                    "unit": "条",
+                    "extra": "",
+                    "url": "https://item.jd.com/100385914436.html"
+                }
+            ]
+        },
+        "gexing-niacinamide-soap": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "京东",
+                    "label": "评价",
+                    "value": "2000+",
+                    "unit": "条",
+                    "extra": "",
+                    "url": "https://item.jd.com/100304381522.html"
+                }
+            ]
+        },
+        "gexing-nasal-spray": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "京东",
+                    "label": "评价",
+                    "value": "200+",
+                    "unit": "条",
+                    "extra": "",
+                    "url": "https://item.jd.com/100305967334.html"
+                }
+            ]
+        },
+        "gexing-nail-serum": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "京东",
+                    "label": "评价",
+                    "value": "1万+",
+                    "unit": "条",
+                    "extra": "",
+                    "url": "https://item.jd.com/100300189768.html"
+                }
+            ]
+        },
+        "gexing-shampoo-soap": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "京东",
+                    "label": "评价",
+                    "value": "2000+",
+                    "unit": "条",
+                    "extra": "",
+                    "url": "https://item.jd.com/100304381484.html"
+                }
+            ]
+        },
+        "gexing-eye-mask": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "京东",
+                    "label": "评价",
+                    "value": "2万+",
+                    "unit": "条",
+                    "extra": "",
+                    "url": "https://item.jd.com/100298763362.html"
+                }
+            ]
+        },
+        "tongbabe-diaper-cream": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "京东",
+                    "label": "评价",
+                    "value": "2000+",
+                    "unit": "条",
+                    "extra": "",
+                    "url": "https://item.jd.com/100315247738.html"
+                }
+            ]
+        },
+        "tongbabe-underwear-detergent": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "京东",
+                    "label": "评价",
+                    "value": "5000+",
+                    "unit": "条",
+                    "extra": "",
+                    "url": "https://item.jd.com/100241854131.html"
+                }
+            ]
+        },
+        "tongbabe-kids-toothpaste": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "京东",
+                    "label": "评价",
+                    "value": "2万+",
+                    "unit": "条",
+                    "extra": "",
+                    "url": "https://item.jd.com/100328919075.html"
+                }
+            ]
+        },
+        "tongbabe-saline-spray": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "京东",
+                    "label": "评价",
+                    "value": "5000+",
+                    "unit": "条",
+                    "extra": "",
+                    "url": "https://item.jd.com/100232410939.html"
+                }
+            ]
+        },
+        "tongbabe-petrolatum-lotion": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "京东",
+                    "label": "评价",
+                    "value": "2000+",
+                    "unit": "条",
+                    "extra": "",
+                    "url": "https://item.jd.com/100323812125.html"
+                }
+            ]
+        },
+        "tongbabe-kids-shampoo": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "京东",
+                    "label": "评价",
+                    "value": "1万+",
+                    "unit": "条",
+                    "extra": "",
+                    "url": "https://item.jd.com/100328882095.html"
+                }
+            ]
+        },
+        "dr-veryoce-salicylic-body-wash": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "拼多多",
+                    "label": "已拼",
+                    "value": "1万+",
+                    "unit": "件",
+                    "extra": "",
+                    "url": "https://mobile.pinduoduo.com/goods.html?goods_id=917018022709"
+                }
+            ]
+        },
+        "poemoon-mite-spray": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "拼多多",
+                    "label": "已拼",
+                    "value": "2.9万+",
+                    "unit": "件",
+                    "extra": "",
+                    "url": "https://mobile.pinduoduo.com/goods.html?goods_id=923103273014"
+                },
+                {
+                    "platform": "京东",
+                    "label": "评价",
+                    "value": "1万+",
+                    "unit": "条",
+                    "extra": "",
+                    "url": "https://item.jd.com/100204287613.html"
+                }
+            ]
+        },
+        "tongbabe-baby-oil": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "京东",
+                    "label": "评价",
+                    "value": "5000+",
+                    "unit": "条",
+                    "extra": "",
+                    "url": "https://item.jd.com/100450170664.html"
+                }
+            ]
+        },
+        "drveryoce-fruit-acid-body-wash": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "拼多多",
+                    "label": "已拼",
+                    "value": "49.1万+",
+                    "unit": "件",
+                    "extra": "",
+                    "url": "https://mobile.pinduoduo.com/goods.html?goods_id=886511963874"
+                }
+            ]
+        },
+        "drveryoce-teen-cleansing-mousse": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "拼多多",
+                    "label": "已拼",
+                    "value": "8501",
+                    "unit": "件",
+                    "extra": "",
+                    "url": "https://mobile.pinduoduo.com/goods.html?goods_id=856270523346"
+                }
+            ]
+        },
+        "drveryoce-student-facial-wash": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "拼多多",
+                    "label": "已拼",
+                    "value": "1万+",
+                    "unit": "件",
+                    "extra": "",
+                    "url": "https://mobile.pinduoduo.com/goods.html?goods_id=821536287107"
+                }
+            ]
+        },
+        "drveryoce-b5-hair-mask": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "拼多多",
+                    "label": "已拼",
+                    "value": "10万+",
+                    "unit": "件",
+                    "extra": "",
+                    "url": "https://mobile.pinduoduo.com/goods.html?goods_id=917007825211"
+                }
+            ]
+        },
+        "drveryoce-selenium-shampoo": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "拼多多",
+                    "label": "已拼",
+                    "value": "3310",
+                    "unit": "件",
+                    "extra": "",
+                    "url": "https://mobile.pinduoduo.com/goods.html?goods_id=854620536155"
+                }
+            ]
+        },
+        "drveryoce-kids-shampoo": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "拼多多",
+                    "label": "已拼",
+                    "value": "3.2万+",
+                    "unit": "件",
+                    "extra": "",
+                    "url": "https://mobile.pinduoduo.com/goods.html?goods_id=955374707448"
+                }
+            ]
+        }
+    }
+}

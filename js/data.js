@@ -399,12 +399,11 @@ const projectsData = [
         "id": 1788513859936,
         "slug": "3d-printer-et4",
         "sortOrder": 29,
-        "isTop": true,
+        "isTop": false,
         "title": "3D打印机 ET4",
         "category": "3d",
         "categoryName": "3D渲染",
         "displayStyle": "B",
-        "subtitle": "",
         "image": "images/cases/ET4/7月26日-1-1.gif",
         "gallery": [
             "images/cases/ET4/7月26日-1-1.gif",
@@ -419,7 +418,12 @@ const projectsData = [
             "images/cases/ET4/A9.webp",
             "images/cases/ET4/A10.webp"
         ],
+        "subtitle": "",
         "description": "3D打印机 ET4（3D渲染）设计案例，展示设计思路与视觉呈现。溪风设计 XIFOFLY 提供专业设计服务。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
         "tags": []
     },
     {
@@ -608,12 +612,11 @@ const projectsData = [
         "id": 1788513859942,
         "slug": "3d-printing-pen-vp05",
         "sortOrder": 41,
-        "isTop": true,
+        "isTop": false,
         "title": "3D打印笔 VP05",
         "category": "3d",
         "categoryName": "3D渲染",
         "displayStyle": "B",
-        "subtitle": "",
         "image": "images/cases/VP05/Vp05纯渲染-1.gif",
         "gallery": [
             "images/cases/VP05/Vp05纯渲染-1.gif",
@@ -635,7 +638,12 @@ const projectsData = [
             "images/cases/VP05/A8.webp",
             "images/cases/VP05/A9.webp"
         ],
+        "subtitle": "",
         "description": "3D打印笔 VP05（3D渲染）设计案例，展示设计思路与视觉呈现。溪风设计 XIFOFLY 提供专业设计服务。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
         "tags": []
     },
     {
@@ -858,13 +866,40 @@ const projectsData = [
             "images/cases/灯具包装盒/PAN-38y43-A4-NE-Q-JUL2023.webp",
             "images/cases/灯具包装盒/RR-LED-TRACK-LIGHT-20W-INNER.webp"
         ],
-        "subtitle": "",
+        "subtitle": "面板灯、射灯、轨道灯，整套彩盒共用一套版面语言",
         "description": "灯具包装盒（包装设计）设计案例，展示设计思路与视觉呈现。溪风设计 XIFOFLY 提供专业设计服务。",
         "challenge": "",
         "solution": "",
         "results": [],
         "features": [],
-        "tags": []
+        "tags": [
+            "123",
+            "215521",
+            "2153634"
+        ],
+        "sales": {
+            "visible": true,
+            "updated": "2026-12-01",
+            "items": [
+                {
+                    "platform": "抖音商城",
+                    "label": "已售",
+                    "value": "6.69万",
+                    "unit": "件",
+                    "extra": "评价 5992",
+                    "url": "https://v.douyin.com/wpM_LIhVRZ0/"
+                },
+                {
+                    "platform": "京东",
+                    "label": "已售",
+                    "value": "8600+",
+                    "unit": "件",
+                    "extra": "评价 8600+",
+                    "url": "https://item.jd.com/10149688111955.html"
+                }
+            ],
+            "_备注": "示例数据：京东那条数字是编的，仅用于看表现层，填真链接前请替换"
+        }
     },
     {
         "id": 1788513859952,
@@ -1324,6 +1359,1150 @@ const projectsData = [
         ],
         "description": "悠贝初品牌IP角色（品牌设计）设计案例，展示设计思路与视觉呈现。溪风设计 XIFOFLY 提供专业设计服务。",
         "tags": []
+    },
+    {
+        "id": 1796110552214,
+        "slug": "tongbabe-kids-conditioner",
+        "sortOrder": 95,
+        "isTop": false,
+        "title": "童贝比 儿童护发素",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/童贝比 儿童护发素/01.webp",
+        "gallery": [
+            "images/cases/童贝比 儿童护发素/01.webp"
+        ,
+            "images/cases/童贝比 儿童护发素/02.webp"],
+        "subtitle": "",
+        "description": "童贝比 儿童护发素的包装设计与线上在售记录。拼多多 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "童贝比",
+            "母婴",
+            "洗护"
+        ]
+    },
+    {
+        "id": 1796110552370,
+        "slug": "tongbabe-kids-cream",
+        "sortOrder": 96,
+        "isTop": false,
+        "title": "童贝比 儿童面霜",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/童贝比 儿童面霜/01.webp",
+        "gallery": [
+            "images/cases/童贝比 儿童面霜/01.webp"
+        ,
+            "images/cases/童贝比 儿童面霜/02.webp"],
+        "subtitle": "",
+        "description": "童贝比 儿童面霜的包装设计与线上在售记录。拼多多 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "童贝比",
+            "母婴",
+            "面霜"
+        ]
+    },
+    {
+        "id": 1796110568035,
+        "slug": "tongbabe-lanolin-cream",
+        "sortOrder": 97,
+        "isTop": false,
+        "title": "童贝比 儿童绵羊油面霜",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/童贝比 儿童绵羊油面霜/01.webp",
+        "gallery": [
+            "images/cases/童贝比 儿童绵羊油面霜/01.webp",
+            "images/cases/童贝比 儿童绵羊油面霜/02.webp",
+            "images/cases/童贝比 儿童绵羊油面霜/03.webp",
+            "images/cases/童贝比 儿童绵羊油面霜/04.webp",
+            "images/cases/童贝比 儿童绵羊油面霜/05.webp",
+            "images/cases/童贝比 儿童绵羊油面霜/06.webp",
+            "images/cases/童贝比 儿童绵羊油面霜/07.webp"
+        ],
+        "subtitle": "",
+        "description": "童贝比 儿童绵羊油面霜的包装设计与线上在售记录。拼多多 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "童贝比",
+            "母婴",
+            "面霜"
+        ]
+    },
+    {
+        "id": 1796110569315,
+        "slug": "poemoon-aligner-cleaner",
+        "sortOrder": 98,
+        "isTop": false,
+        "title": "Poemoon 牙套清洁片",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/Poemoon 牙套清洁片/01.webp",
+        "gallery": [
+            "images/cases/Poemoon 牙套清洁片/01.webp",
+            "images/cases/Poemoon 牙套清洁片/02.webp",
+            "images/cases/Poemoon 牙套清洁片/03.webp",
+            "images/cases/Poemoon 牙套清洁片/04.webp",
+            "images/cases/Poemoon 牙套清洁片/05.webp",
+            "images/cases/Poemoon 牙套清洁片/06.webp",
+            "images/cases/Poemoon 牙套清洁片/07.webp"
+        ,
+            "images/cases/Poemoon 牙套清洁片/08.webp",
+            "images/cases/Poemoon 牙套清洁片/09.webp"],
+        "subtitle": "",
+        "description": "Poemoon 牙套清洁片的包装设计与线上在售记录。拼多多 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "Pomoon",
+            "口腔",
+            "清洁"
+        ]
+    },
+    {
+        "id": 1796110571624,
+        "slug": "poemoon-men-intimate-wash",
+        "sortOrder": 99,
+        "isTop": false,
+        "title": "Poemoon 男士私密清洗液",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/Poemoon 男士私密清洗液/01.webp",
+        "gallery": [
+            "images/cases/Poemoon 男士私密清洗液/01.webp",
+            "images/cases/Poemoon 男士私密清洗液/02.webp",
+            "images/cases/Poemoon 男士私密清洗液/03.webp",
+            "images/cases/Poemoon 男士私密清洗液/04.webp",
+            "images/cases/Poemoon 男士私密清洗液/05.webp",
+            "images/cases/Poemoon 男士私密清洗液/06.webp",
+            "images/cases/Poemoon 男士私密清洗液/07.webp"
+        ,
+            "images/cases/Poemoon 男士私密清洗液/08.webp",
+            "images/cases/Poemoon 男士私密清洗液/09.webp"],
+        "subtitle": "",
+        "description": "Poemoon 男士私密清洗液的包装设计与线上在售记录。拼多多 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "Pomoon",
+            "洗护",
+            "男士"
+        ]
+    },
+    {
+        "id": 1796110573135,
+        "slug": "poemoon-teen-toothpaste",
+        "sortOrder": 100,
+        "isTop": false,
+        "title": "Poemoon 青少年牙膏",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/Poemoon 青少年牙膏/01.webp",
+        "gallery": [
+            "images/cases/Poemoon 青少年牙膏/01.webp",
+            "images/cases/Poemoon 青少年牙膏/02.webp",
+            "images/cases/Poemoon 青少年牙膏/03.webp",
+            "images/cases/Poemoon 青少年牙膏/04.webp",
+            "images/cases/Poemoon 青少年牙膏/05.webp",
+            "images/cases/Poemoon 青少年牙膏/06.webp",
+            "images/cases/Poemoon 青少年牙膏/07.webp",
+            "images/cases/Poemoon 青少年牙膏/08.webp",
+            "images/cases/Poemoon 青少年牙膏/09.webp"
+        ],
+        "subtitle": "",
+        "description": "Poemoon 青少年牙膏的包装设计与线上在售记录。拼多多、京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "Pomoon",
+            "口腔",
+            "牙膏"
+        ]
+    },
+    {
+        "id": 1796110573374,
+        "slug": "poemoon-produce-wash",
+        "sortOrder": 101,
+        "isTop": false,
+        "title": "Poemoon 餐具果蔬净",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/Poemoon 餐具果蔬净/01.webp",
+        "gallery": [
+            "images/cases/Poemoon 餐具果蔬净/01.webp",
+            "images/cases/Poemoon 餐具果蔬净/02.webp"
+        ,
+            "images/cases/Poemoon 餐具果蔬净/03.webp"],
+        "subtitle": "",
+        "description": "Poemoon 餐具果蔬净的包装设计与线上在售记录。拼多多、京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "Pomoon",
+            "家清",
+            "果蔬净"
+        ]
+    },
+    {
+        "id": 1796110573543,
+        "slug": "poemoon-underwear-detergent",
+        "sortOrder": 102,
+        "isTop": false,
+        "title": "Poemoon 内衣洗衣液",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/Poemoon 内衣洗衣液/01.webp",
+        "gallery": [
+            "images/cases/Poemoon 内衣洗衣液/01.webp",
+            "images/cases/Poemoon 内衣洗衣液/02.webp"
+        ,
+            "images/cases/Poemoon 内衣洗衣液/03.webp"],
+        "subtitle": "",
+        "description": "Poemoon 内衣洗衣液的包装设计与线上在售记录。拼多多、京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "Pomoon",
+            "洗护",
+            "内衣洗衣液"
+        ]
+    },
+    {
+        "id": 1796110573638,
+        "slug": "poemoon-drain-repellent",
+        "sortOrder": 103,
+        "isTop": false,
+        "title": "Poemoon 下水道驱虫剂",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/Poemoon 下水道驱虫剂/01.webp",
+        "gallery": [
+            "images/cases/Poemoon 下水道驱虫剂/01.webp"
+        ,
+            "images/cases/Poemoon 下水道驱虫剂/02.webp"],
+        "subtitle": "",
+        "description": "Poemoon 下水道驱虫剂的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "Pomoon",
+            "家清",
+            "驱虫"
+        ]
+    },
+    {
+        "id": 1796110573728,
+        "slug": "poemoon-oxygen-bleach",
+        "sortOrder": 104,
+        "isTop": false,
+        "title": "Poemoon 爆炸盐",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/Poemoon 爆炸盐/01.webp",
+        "gallery": [
+            "images/cases/Poemoon 爆炸盐/01.webp"
+        ,
+            "images/cases/Poemoon 爆炸盐/02.webp"],
+        "subtitle": "",
+        "description": "Poemoon 爆炸盐的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "Pomoon",
+            "家清",
+            "洗衣"
+        ]
+    },
+    {
+        "id": 1796110574578,
+        "slug": "poemoon-uniform-cleaner",
+        "sortOrder": 105,
+        "isTop": false,
+        "title": "Poemoon 校服净",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/Poemoon 校服净/01.webp",
+        "gallery": [
+            "images/cases/Poemoon 校服净/01.webp",
+            "images/cases/Poemoon 校服净/02.webp",
+            "images/cases/Poemoon 校服净/03.webp"
+        ,
+            "images/cases/Poemoon 校服净/04.webp"],
+        "subtitle": "",
+        "description": "Poemoon 校服净的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "Pomoon",
+            "家清",
+            "校服净"
+        ]
+    },
+    {
+        "id": 1796110574698,
+        "slug": "poemoon-ac-cleaner",
+        "sortOrder": 106,
+        "isTop": false,
+        "title": "Poemoon 空调清洁剂",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/Poemoon 空调清洁剂/01.webp",
+        "gallery": [
+            "images/cases/Poemoon 空调清洁剂/01.webp"
+        ,
+            "images/cases/Poemoon 空调清洁剂/02.webp"],
+        "subtitle": "",
+        "description": "Poemoon 空调清洁剂的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "Pomoon",
+            "家清",
+            "空调"
+        ]
+    },
+    {
+        "id": 1796110574854,
+        "slug": "poemoon-sneaker-cleaner",
+        "sortOrder": 107,
+        "isTop": false,
+        "title": "Poemoon 小白鞋清洁剂",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/Poemoon 小白鞋清洁剂/01.webp",
+        "gallery": [
+            "images/cases/Poemoon 小白鞋清洁剂/01.webp"
+        ],
+        "subtitle": "",
+        "description": "Poemoon 小白鞋清洁剂的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "Pomoon",
+            "家清",
+            "鞋类"
+        ]
+    },
+    {
+        "id": 1796110575344,
+        "slug": "poemoon-wool-detergent",
+        "sortOrder": 108,
+        "isTop": false,
+        "title": "Poemoon 真丝羊毛洗涤剂",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/Poemoon 真丝羊毛洗涤剂/01.webp",
+        "gallery": [
+            "images/cases/Poemoon 真丝羊毛洗涤剂/01.webp",
+            "images/cases/Poemoon 真丝羊毛洗涤剂/02.webp",
+            "images/cases/Poemoon 真丝羊毛洗涤剂/03.webp"
+        ,
+            "images/cases/Poemoon 真丝羊毛洗涤剂/04.webp"],
+        "subtitle": "",
+        "description": "Poemoon 真丝羊毛洗涤剂的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "Pomoon",
+            "洗护",
+            "真丝羊毛"
+        ]
+    },
+    {
+        "id": 1796110575443,
+        "slug": "poemoon-whitening-toothpaste",
+        "sortOrder": 109,
+        "isTop": false,
+        "title": "Poemoon 美白牙膏",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/Poemoon 美白牙膏/01.webp",
+        "gallery": [
+            "images/cases/Poemoon 美白牙膏/01.webp"
+        ,
+            "images/cases/Poemoon 美白牙膏/02.webp",
+            "images/cases/Poemoon 美白牙膏/03.webp"],
+        "subtitle": "",
+        "description": "Poemoon 美白牙膏的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "Pomoon",
+            "口腔",
+            "牙膏"
+        ]
+    },
+    {
+        "id": 1796110575535,
+        "slug": "poemoon-disinfectant",
+        "sortOrder": 110,
+        "isTop": false,
+        "title": "Poemoon 衣物消毒液",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/Poemoon 衣物消毒液/01.webp",
+        "gallery": [
+            "images/cases/Poemoon 衣物消毒液/01.webp"
+        ,
+            "images/cases/Poemoon 衣物消毒液/02.webp"],
+        "subtitle": "",
+        "description": "Poemoon 衣物消毒液的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "Pomoon",
+            "家清",
+            "消毒"
+        ]
+    },
+    {
+        "id": 1796110575628,
+        "slug": "poemoon-disinfect-spray",
+        "sortOrder": 111,
+        "isTop": false,
+        "title": "Poemoon 消毒喷雾",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/Poemoon 消毒喷雾/01.webp",
+        "gallery": [
+            "images/cases/Poemoon 消毒喷雾/01.webp"
+        ,
+            "images/cases/Poemoon 消毒喷雾/02.webp"],
+        "subtitle": "",
+        "description": "Poemoon 消毒喷雾的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "Pomoon",
+            "家清",
+            "消毒"
+        ]
+    },
+    {
+        "id": 1796110575739,
+        "slug": "poemoon-mothball",
+        "sortOrder": 112,
+        "isTop": false,
+        "title": "Poemoon 香型樟脑丸",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/Poemoon 香型樟脑丸/01.webp",
+        "gallery": [
+            "images/cases/Poemoon 香型樟脑丸/01.webp"
+        ,
+            "images/cases/Poemoon 香型樟脑丸/02.webp",
+            "images/cases/Poemoon 香型樟脑丸/03.webp",
+            "images/cases/Poemoon 香型樟脑丸/04.webp"],
+        "subtitle": "",
+        "description": "Poemoon 香型樟脑丸的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "Pomoon",
+            "家清",
+            "防蛀"
+        ]
+    },
+    {
+        "id": 1796110575927,
+        "slug": "poemoon-roach-bait",
+        "sortOrder": 113,
+        "isTop": false,
+        "title": "Poemoon 蟑螂药饵剂",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/Poemoon 蟑螂药饵剂/01.webp",
+        "gallery": [
+            "images/cases/Poemoon 蟑螂药饵剂/01.webp"
+        ,
+            "images/cases/Poemoon 蟑螂药饵剂/02.webp",
+            "images/cases/Poemoon 蟑螂药饵剂/03.webp"],
+        "subtitle": "",
+        "description": "Poemoon 蟑螂药饵剂的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "Pomoon",
+            "家清",
+            "驱虫"
+        ]
+    },
+    {
+        "id": 1796110576014,
+        "slug": "gexing-scar-patch",
+        "sortOrder": 114,
+        "isTop": false,
+        "title": "葛幸药房 医用疤痕贴",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/葛幸药房 医用疤痕贴/01.webp",
+        "gallery": [
+            "images/cases/葛幸药房 医用疤痕贴/01.webp"
+        ,
+            "images/cases/葛幸药房 医用疤痕贴/02.webp",
+            "images/cases/葛幸药房 医用疤痕贴/03.webp",
+            "images/cases/葛幸药房 医用疤痕贴/04.webp"],
+        "subtitle": "",
+        "description": "葛幸药房 医用疤痕贴的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "葛幸药房",
+            "药妆",
+            "疤痕"
+        ]
+    },
+    {
+        "id": 1796110576126,
+        "slug": "gexing-mouthwash",
+        "sortOrder": 115,
+        "isTop": false,
+        "title": "葛幸药房 漱口水",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/葛幸药房 漱口水/01.webp",
+        "gallery": [
+            "images/cases/葛幸药房 漱口水/01.webp"
+        ,
+            "images/cases/葛幸药房 漱口水/02.webp"],
+        "subtitle": "",
+        "description": "葛幸药房 漱口水的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "葛幸药房",
+            "口腔",
+            "漱口水"
+        ]
+    },
+    {
+        "id": 1796110576272,
+        "slug": "gexing-scar-gel",
+        "sortOrder": 116,
+        "isTop": false,
+        "title": "葛幸药房 祛疤膏",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/葛幸药房 祛疤膏/01.webp",
+        "gallery": [
+            "images/cases/葛幸药房 祛疤膏/01.webp"
+        ],
+        "subtitle": "",
+        "description": "葛幸药房 祛疤膏的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "葛幸药房",
+            "药妆",
+            "疤痕"
+        ]
+    },
+    {
+        "id": 1796110576442,
+        "slug": "gexing-niacinamide-soap",
+        "sortOrder": 117,
+        "isTop": false,
+        "title": "葛幸药房 烟酰胺香皂",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/葛幸药房 烟酰胺香皂/01.webp",
+        "gallery": [
+            "images/cases/葛幸药房 烟酰胺香皂/01.webp"
+        ,
+            "images/cases/葛幸药房 烟酰胺香皂/02.webp"],
+        "subtitle": "",
+        "description": "葛幸药房 烟酰胺香皂的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "葛幸药房",
+            "洗护",
+            "香皂"
+        ]
+    },
+    {
+        "id": 1796110576645,
+        "slug": "gexing-nasal-spray",
+        "sortOrder": 118,
+        "isTop": false,
+        "title": "葛幸药房 鼻腔喷雾剂",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/葛幸药房 鼻腔喷雾剂/01.webp",
+        "gallery": [
+            "images/cases/葛幸药房 鼻腔喷雾剂/01.webp"
+        ,
+            "images/cases/葛幸药房 鼻腔喷雾剂/02.webp"],
+        "subtitle": "",
+        "description": "葛幸药房 鼻腔喷雾剂的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "葛幸药房",
+            "鼻腔护理"
+        ]
+    },
+    {
+        "id": 1796110576772,
+        "slug": "gexing-nail-serum",
+        "sortOrder": 119,
+        "isTop": false,
+        "title": "葛幸药房 灰指甲抑菌液",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/葛幸药房 灰指甲抑菌液/01.webp",
+        "gallery": [
+            "images/cases/葛幸药房 灰指甲抑菌液/01.webp"
+        ,
+            "images/cases/葛幸药房 灰指甲抑菌液/02.webp"],
+        "subtitle": "",
+        "description": "葛幸药房 灰指甲抑菌液的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "葛幸药房",
+            "抑菌",
+            "手足护理"
+        ]
+    },
+    {
+        "id": 1796110577958,
+        "slug": "gexing-shampoo-soap",
+        "sortOrder": 120,
+        "isTop": false,
+        "title": "葛幸药房 侧柏叶洗发皂",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/葛幸药房 侧柏叶洗发皂/01.webp",
+        "gallery": [
+            "images/cases/葛幸药房 侧柏叶洗发皂/01.webp",
+            "images/cases/葛幸药房 侧柏叶洗发皂/02.webp",
+            "images/cases/葛幸药房 侧柏叶洗发皂/03.webp",
+            "images/cases/葛幸药房 侧柏叶洗发皂/04.webp"
+        ,
+            "images/cases/葛幸药房 侧柏叶洗发皂/05.webp"],
+        "subtitle": "",
+        "description": "葛幸药房 侧柏叶洗发皂的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "葛幸药房",
+            "洗护",
+            "洗发皂"
+        ]
+    },
+    {
+        "id": 1796110580410,
+        "slug": "gexing-eye-mask",
+        "sortOrder": 121,
+        "isTop": false,
+        "title": "葛幸药房 叶黄素蒸汽眼罩",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/葛幸药房 叶黄素蒸汽眼罩/01.webp",
+        "gallery": [
+            "images/cases/葛幸药房 叶黄素蒸汽眼罩/01.webp",
+            "images/cases/葛幸药房 叶黄素蒸汽眼罩/02.webp",
+            "images/cases/葛幸药房 叶黄素蒸汽眼罩/03.webp",
+            "images/cases/葛幸药房 叶黄素蒸汽眼罩/04.webp",
+            "images/cases/葛幸药房 叶黄素蒸汽眼罩/05.webp",
+            "images/cases/葛幸药房 叶黄素蒸汽眼罩/06.webp",
+            "images/cases/葛幸药房 叶黄素蒸汽眼罩/07.webp"
+        ,
+            "images/cases/葛幸药房 叶黄素蒸汽眼罩/08.webp",
+            "images/cases/葛幸药房 叶黄素蒸汽眼罩/09.webp"],
+        "subtitle": "",
+        "description": "葛幸药房 叶黄素蒸汽眼罩的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "葛幸药房",
+            "护眼",
+            "眼罩"
+        ]
+    },
+    {
+        "id": 1796110580566,
+        "slug": "tongbabe-diaper-cream",
+        "sortOrder": 122,
+        "isTop": false,
+        "title": "童贝比 婴儿护臀膏",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/童贝比 婴儿护臀膏/01.webp",
+        "gallery": [
+            "images/cases/童贝比 婴儿护臀膏/01.webp"
+        ,
+            "images/cases/童贝比 婴儿护臀膏/02.webp"],
+        "subtitle": "",
+        "description": "童贝比 婴儿护臀膏的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "童贝比",
+            "母婴",
+            "护臀"
+        ]
+    },
+    {
+        "id": 1796110580911,
+        "slug": "tongbabe-underwear-detergent",
+        "sortOrder": 123,
+        "isTop": false,
+        "title": "童贝比 青少年内衣裤洗衣液",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/童贝比 青少年内衣裤洗衣液/01.webp",
+        "gallery": [
+            "images/cases/童贝比 青少年内衣裤洗衣液/01.webp",
+            "images/cases/童贝比 青少年内衣裤洗衣液/02.webp"
+        ,
+            "images/cases/童贝比 青少年内衣裤洗衣液/03.webp"],
+        "subtitle": "",
+        "description": "童贝比 青少年内衣裤洗衣液的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "童贝比",
+            "洗护",
+            "内衣洗衣液"
+        ]
+    },
+    {
+        "id": 1796110580990,
+        "slug": "tongbabe-kids-toothpaste",
+        "sortOrder": 124,
+        "isTop": false,
+        "title": "童贝比 儿童奥拉氟牙膏",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/童贝比 儿童奥拉氟牙膏/01.webp",
+        "gallery": [
+            "images/cases/童贝比 儿童奥拉氟牙膏/01.webp"
+        ,
+            "images/cases/童贝比 儿童奥拉氟牙膏/02.webp"],
+        "subtitle": "",
+        "description": "童贝比 儿童奥拉氟牙膏的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "童贝比",
+            "口腔",
+            "牙膏"
+        ]
+    },
+    {
+        "id": 1796110581073,
+        "slug": "tongbabe-saline-spray",
+        "sortOrder": 125,
+        "isTop": false,
+        "title": "童贝比 生理盐水鼻腔喷雾",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/童贝比 生理盐水鼻腔喷雾/01.webp",
+        "gallery": [
+            "images/cases/童贝比 生理盐水鼻腔喷雾/01.webp"
+        ,
+            "images/cases/童贝比 生理盐水鼻腔喷雾/02.webp"],
+        "subtitle": "",
+        "description": "童贝比 生理盐水鼻腔喷雾的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "童贝比",
+            "母婴",
+            "鼻腔护理"
+        ]
+    },
+    {
+        "id": 1796110581260,
+        "slug": "tongbabe-petrolatum-lotion",
+        "sortOrder": 126,
+        "isTop": false,
+        "title": "童贝比 凡士林润肤乳",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/童贝比 凡士林润肤乳/01.webp",
+        "gallery": [
+            "images/cases/童贝比 凡士林润肤乳/01.webp"
+        ,
+            "images/cases/童贝比 凡士林润肤乳/02.webp",
+            "images/cases/童贝比 凡士林润肤乳/03.webp"],
+        "subtitle": "",
+        "description": "童贝比 凡士林润肤乳的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "童贝比",
+            "母婴",
+            "润肤乳"
+        ]
+    },
+    {
+        "id": 1796110581411,
+        "slug": "tongbabe-kids-shampoo",
+        "sortOrder": 127,
+        "isTop": false,
+        "title": "童贝比 儿童洗发水",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/童贝比 儿童洗发水/01.webp",
+        "gallery": [
+            "images/cases/童贝比 儿童洗发水/01.webp"
+        ,
+            "images/cases/童贝比 儿童洗发水/02.webp",
+            "images/cases/童贝比 儿童洗发水/03.webp"],
+        "subtitle": "",
+        "description": "童贝比 儿童洗发水的包装设计与线上在售记录。京东、拼多多 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "童贝比",
+            "母婴",
+            "洗发水"
+        ]
+    },
+    {
+        "id": 1796110589158,
+        "slug": "dr-veryoce-salicylic-body-wash",
+        "sortOrder": 132,
+        "isTop": false,
+        "title": "DR.VERYOCE 水杨酸沐浴露",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/DR.VERYOCE 水杨酸沐浴露/01.webp",
+        "gallery": [
+            "images/cases/DR.VERYOCE 水杨酸沐浴露/01.webp"
+        ,
+            "images/cases/DR.VERYOCE 水杨酸沐浴露/02.webp"],
+        "subtitle": "",
+        "description": "DR.VERYOCE 水杨酸沐浴露的包装设计与线上在售记录。拼多多 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "DR.VERYOCE",
+            "洗护",
+            "沐浴露"
+        ]
+    },
+    {
+        "id": 1796110635639,
+        "slug": "poemoon-mite-spray",
+        "sortOrder": 134,
+        "isTop": false,
+        "title": "Poemoon 除螨喷雾",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/Poemoon 除螨喷雾/01.webp",
+        "gallery": [
+            "images/cases/Poemoon 除螨喷雾/01.webp",
+            "images/cases/Poemoon 除螨喷雾/02.webp",
+            "images/cases/Poemoon 除螨喷雾/03.webp",
+            "images/cases/Poemoon 除螨喷雾/04.webp"
+        ,
+            "images/cases/Poemoon 除螨喷雾/05.webp",
+            "images/cases/Poemoon 除螨喷雾/06.webp",
+            "images/cases/Poemoon 除螨喷雾/07.webp",
+            "images/cases/Poemoon 除螨喷雾/08.webp"],
+        "subtitle": "",
+        "description": "Poemoon 除螨喷雾的包装设计与线上在售记录。拼多多、京东 前台可见在售数据，数字为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "Pomoon",
+            "家清",
+            "除螨"
+        ]
+    },
+    {
+        "id": 1796110635832,
+        "slug": "tongbabe-baby-oil",
+        "sortOrder": 135,
+        "isTop": false,
+        "title": "童贝比 婴儿抚触油",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/童贝比 婴儿抚触油/01.webp",
+        "gallery": [
+            "images/cases/童贝比 婴儿抚触油/01.webp",
+            "images/cases/童贝比 婴儿抚触油/02.webp"
+        ,
+            "images/cases/童贝比 婴儿抚触油/03.webp",
+            "images/cases/童贝比 婴儿抚触油/04.webp"],
+        "subtitle": "",
+        "description": "童贝比 婴儿抚触油的包装设计与线上在售记录。京东 前台可见在售数据，数字为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "童贝比",
+            "母婴",
+            "抚触油"
+        ]
+    },
+    {
+        "id": 1796112615878,
+        "slug": "drveryoce-fruit-acid-body-wash",
+        "sortOrder": 136,
+        "isTop": false,
+        "title": "DR.VERYOCE 果酸沐浴露",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/DR.VERYOCE 果酸沐浴露/01.webp",
+        "gallery": [
+            "images/cases/DR.VERYOCE 果酸沐浴露/01.webp"
+        ,
+            "images/cases/DR.VERYOCE 果酸沐浴露/02.webp"],
+        "subtitle": "",
+        "description": "DR.VERYOCE 果酸沐浴露的包装设计，拼多多前台可见在售数据，数字为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "包装设计",
+            "电商"
+        ]
+    },
+    {
+        "id": 1796112615981,
+        "slug": "drveryoce-teen-cleansing-mousse",
+        "sortOrder": 137,
+        "isTop": false,
+        "title": "DR.VERYOCE 青少年洁面慕斯",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/DR.VERYOCE 青少年洁面慕斯/01.webp",
+        "gallery": [
+            "images/cases/DR.VERYOCE 青少年洁面慕斯/01.webp"
+        ,
+            "images/cases/DR.VERYOCE 青少年洁面慕斯/02.webp",
+            "images/cases/DR.VERYOCE 青少年洁面慕斯/03.webp"],
+        "subtitle": "",
+        "description": "DR.VERYOCE 青少年洁面慕斯的包装设计，拼多多前台可见在售数据，数字为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "包装设计",
+            "电商"
+        ]
+    },
+    {
+        "id": 1796112616105,
+        "slug": "drveryoce-student-facial-wash",
+        "sortOrder": 138,
+        "isTop": false,
+        "title": "DR.VERYOCE 学生氨基酸洗面奶",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/DR.VERYOCE 学生氨基酸洗面奶/01.webp",
+        "gallery": [
+            "images/cases/DR.VERYOCE 学生氨基酸洗面奶/01.webp"
+        ,
+            "images/cases/DR.VERYOCE 学生氨基酸洗面奶/02.webp"],
+        "subtitle": "",
+        "description": "DR.VERYOCE 学生氨基酸洗面奶的包装设计，拼多多前台可见在售数据，数字为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "包装设计",
+            "电商"
+        ]
+    },
+    {
+        "id": 1796112616232,
+        "slug": "drveryoce-b5-hair-mask",
+        "sortOrder": 139,
+        "isTop": false,
+        "title": "DR.VERYOCE 多肽角蛋白 B5 发膜",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/DR.VERYOCE 多肽角蛋白 B5 发膜/01.webp",
+        "gallery": [
+            "images/cases/DR.VERYOCE 多肽角蛋白 B5 发膜/01.webp"
+        ,
+            "images/cases/DR.VERYOCE 多肽角蛋白 B5 发膜/02.webp",
+            "images/cases/DR.VERYOCE 多肽角蛋白 B5 发膜/03.webp"],
+        "subtitle": "",
+        "description": "DR.VERYOCE 多肽角蛋白 B5 发膜的包装设计，拼多多前台可见在售数据，数字为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "包装设计",
+            "电商"
+        ]
+    },
+    {
+        "id": 1796112616368,
+        "slug": "drveryoce-selenium-shampoo",
+        "sortOrder": 140,
+        "isTop": false,
+        "title": "DR.VERYOCE 二硫化硒洗发水",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/DR.VERYOCE 二硫化硒洗发水/01.webp",
+        "gallery": [
+            "images/cases/DR.VERYOCE 二硫化硒洗发水/01.webp"
+        ,
+            "images/cases/DR.VERYOCE 二硫化硒洗发水/02.webp"],
+        "subtitle": "",
+        "description": "DR.VERYOCE 二硫化硒洗发水的包装设计，拼多多前台可见在售数据，数字为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "包装设计",
+            "电商"
+        ]
+    },
+    {
+        "id": 1796112635449,
+        "slug": "drveryoce-kids-shampoo",
+        "sortOrder": 141,
+        "isTop": false,
+        "title": "DR.VERYOCE 儿童氨基酸洗发水",
+        "category": "packaging",
+        "categoryName": "包装设计",
+        "displayStyle": "B",
+        "image": "images/cases/DR.VERYOCE 儿童氨基酸洗发水/01.webp",
+        "gallery": [
+            "images/cases/DR.VERYOCE 儿童氨基酸洗发水/01.webp"
+        ,
+            "images/cases/DR.VERYOCE 儿童氨基酸洗发水/02.webp"],
+        "subtitle": "",
+        "description": "DR.VERYOCE 儿童氨基酸洗发水 的包装设计，拼多多前台可见在售数据，数字为人工抓取、按「数据截至」标注。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
+        "tags": [
+            "包装设计",
+            "电商"
+        ]
     }
 ];
 
