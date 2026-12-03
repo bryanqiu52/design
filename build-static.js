@@ -36,7 +36,14 @@ const seo = siteConfig.seo || {};
  * 案例详情页顶部那一条销售数据，只有一个数据源：仓库根的 case-sales.json。
  * 页面不请求任何接口，数字在构建时写死进静态 HTML（跟本文件其它内容一个口径，爬虫可读）。
  * 空态规则：文件缺失 / 没有这个 slug / visible 不是 true / items 为空 → 整条不渲染，
- * 不出现「暂无数据」那种占位。 */
+ * 不出现「暂无数据」那种占位。
+ * 后台在案例里填的 sales 会先被 syncCaseSales 补进来（只增不改），再读。 */
+try {
+    require('./tools/case-sales-sync').syncCaseSales(ROOT, projectsData);
+} catch (e) {
+    console.warn('[在售数据] 同步模块加载失败（' + e.message + '）');
+}
+
 let caseSales = {};
 try {
     const salesPath = path.join(ROOT, 'case-sales.json');

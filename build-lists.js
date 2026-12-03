@@ -270,6 +270,13 @@ function buildLists() {
     }
     const posts = loadBlogIndex();
 
+    /* 后台在案例里填的 sales 先补进 case-sales.json（只增不改），再读列表用 */
+    try {
+        require('./tools/case-sales-sync').syncCaseSales(ROOT, data.projectsData);
+    } catch (e) {
+        console.warn('[在售数据] 同步模块加载失败（' + e.message + '）');
+    }
+
     /* 案例：与 cases.html 的 sortProjects(projectsData) 同序，isTop 置顶优先 */
     const cases = data.sortProjects(data.projectsData).filter(w => w.slug);
     const live = loadCaseLive();
