@@ -278,7 +278,8 @@ function buildLists() {
     }
 
     /* 案例：与 cases.html 的 sortProjects(projectsData) 同序，isTop 置顶优先 */
-    const cases = data.sortProjects(data.projectsData).filter(w => w.slug);
+    /* hidden: true = 留着但不显示，与 build-static 同一条判据 */
+    const cases = data.sortProjects(data.projectsData).filter(w => w.slug && !w.hidden);
     const live = loadCaseLive();
     const casesHtml = cases.map((w, i) =>
         caseCard(w, data.getCategoryName(w.category), i < CASES_PER_PAGE, live[w.slug])
@@ -286,7 +287,7 @@ function buildLists() {
     stat.counts.cases = cases.length;
 
     /* 首页精选：featuredWorks 与首页 JS 同源（sortedProjects.slice(0,8)） */
-    const featured = (data.featuredWorks || []).filter(w => w.slug);
+    const featured = (data.featuredWorks || []).filter(w => w.slug && !w.hidden);
     const featuredHtml = featured.map((w, i) =>
         featuredCard(w, data.getCategoryName(w.category), i)
     ).join('\n');

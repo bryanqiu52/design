@@ -1498,7 +1498,9 @@ function searchWorks(keyword) {
 }
 
 function applyFilters() {
-    let filtered = typeof sortProjects === 'function' ? sortProjects(projectsData) : [...projectsData];
+    /* hidden: true = 后台勾了「不在前台显示」，数据还在 js/data.js 里，只是不露出 */
+    let filtered = (typeof sortProjects === 'function' ? sortProjects(projectsData) : [...projectsData])
+        .filter(work => !work.hidden);
     
     if (currentFilter !== 'all') {
         filtered = filtered.filter(work => work.category === currentFilter);

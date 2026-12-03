@@ -542,7 +542,9 @@ function relatedOf(p, all) {
 const outDir = path.join(ROOT, 'case');
 if (!fs.existsSync(outDir)) fs.mkdirSync(outDir, { recursive: true });
 
-const list = projectsData.filter(p => p.slug);
+/* hidden: true 的案例「留着但不显示」—— 不生成详情页、不进 sitemap，
+   列表页同样不出现（build-lists 里同一条判据）。旧页面会被下面的孤儿清理删掉。 */
+const list = projectsData.filter(p => p.slug && !p.hidden);
 const skipped = projectsData.length - list.length;
 
 const today = new Date().toISOString().slice(0, 10);
