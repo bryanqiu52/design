@@ -1461,8 +1461,8 @@ const projectsData = [
         "image": "images/cases/Poemoon 牙套清洁片/01.webp",
         "gallery": [
             "images/cases/Poemoon 牙套清洁片/01.webp",
-            "images/cases/Poemoon 牙套清洁片/08.webp",
-            "images/cases/Poemoon 牙套清洁片/09.webp"
+            "images/cases/Poemoon 牙套清洁片/09.webp",
+            "images/cases/Poemoon 牙套清洁片/08.webp"
         ],
         "subtitle": "",
         "description": "Poemoon 牙套清洁片的包装设计与线上在售记录。拼多多 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
@@ -1474,7 +1474,12 @@ const projectsData = [
             "Pomoon",
             "口腔",
             "清洁"
-        ]
+        ],
+        "sales": {
+            "visible": false,
+            "updated": "",
+            "items": []
+        }
     },
     {
         "id": 1796110571624,
@@ -1682,31 +1687,6 @@ const projectsData = [
             "Pomoon",
             "家清",
             "空调"
-        ]
-    },
-    {
-        "id": 1796110574854,
-        "slug": "poemoon-sneaker-cleaner",
-        "sortOrder": 107,
-        "isTop": false,
-        "title": "Poemoon 小白鞋清洁剂",
-        "category": "packaging",
-        "categoryName": "包装设计",
-        "displayStyle": "B",
-        "image": "images/cases/Poemoon 小白鞋清洁剂/01.webp",
-        "gallery": [
-            "images/cases/Poemoon 小白鞋清洁剂/01.webp"
-        ],
-        "subtitle": "",
-        "description": "Poemoon 小白鞋清洁剂的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
-        "challenge": "",
-        "solution": "",
-        "results": [],
-        "features": [],
-        "tags": [
-            "Pomoon",
-            "家清",
-            "鞋类"
         ]
     },
     {
@@ -1921,31 +1901,6 @@ const projectsData = [
             "葛幸药房",
             "口腔",
             "漱口水"
-        ]
-    },
-    {
-        "id": 1796110576272,
-        "slug": "gexing-scar-gel",
-        "sortOrder": 116,
-        "isTop": false,
-        "title": "葛幸药房 祛疤膏",
-        "category": "packaging",
-        "categoryName": "包装设计",
-        "displayStyle": "B",
-        "image": "images/cases/葛幸药房 祛疤膏/01.webp",
-        "gallery": [
-            "images/cases/葛幸药房 祛疤膏/01.webp"
-        ],
-        "subtitle": "",
-        "description": "葛幸药房 祛疤膏的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
-        "challenge": "",
-        "solution": "",
-        "results": [],
-        "features": [],
-        "tags": [
-            "葛幸药房",
-            "药妆",
-            "疤痕"
         ]
     },
     {
