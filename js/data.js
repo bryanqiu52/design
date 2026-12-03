@@ -856,7 +856,13 @@ const projectsData = [
         "solution": "",
         "results": [],
         "features": [],
-        "tags": []
+        "tags": [],
+        "sales": {
+            "visible": true,
+            "updated": "2026-12-03",
+            "items": []
+        },
+        "hidden": true
     },
     {
         "id": 1788513859951,
@@ -878,7 +884,7 @@ const projectsData = [
             "images/cases/灯具包装盒/PAN-38y43-A4-NE-Q-JUL2023.webp",
             "images/cases/灯具包装盒/RR-LED-TRACK-LIGHT-20W-INNER.webp"
         ],
-        "subtitle": "面板灯、射灯、轨道灯，整套彩盒共用一套版面语言",
+        "subtitle": "",
         "description": "灯具包装盒（包装设计）设计案例，展示设计思路与视觉呈现。溪风设计 XIFOFLY 提供专业设计服务。",
         "challenge": "",
         "solution": "",
@@ -886,8 +892,8 @@ const projectsData = [
         "features": [],
         "tags": [],
         "sales": {
-            "visible": true,
-            "updated": "2026-12-01",
+            "visible": false,
+            "updated": "",
             "items": []
         }
     },
@@ -2421,9 +2427,9 @@ const sortedProjects = sortProjects(projectsData);
 const featuredWorks = sortedProjects.slice(0, 8);
 
 const categories = {
+    "packaging": "包装设计",
     "branding": "品牌设计",
     "ui": "UI设计",
-    "packaging": "包装设计",
     "dianshang": "电商设计",
     "3d": "3D渲染",
     "aigc": "AIGC",

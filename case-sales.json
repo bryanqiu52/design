@@ -627,20 +627,6 @@
                     "url": "https://mobile.pinduoduo.com/goods.html?goods_id=955374707448"
                 }
             ]
-        },
-        "filament-tote-bag": {
-            "visible": true,
-            "updated": "2026-12-03",
-            "items": [
-                {
-                    "platform": "京东",
-                    "label": "已售",
-                    "value": "3.3万",
-                    "unit": "",
-                    "extra": "",
-                    "url": "https://item.jd.com/100304381522.html"
-                }
-            ]
         }
     }
 }
