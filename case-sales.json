@@ -28,20 +28,6 @@
     },
     "_临时演示": "下面这条是给老板看表现层用的示例：抖音的数字是 2026-12-01 实测抓到的真数据，京东那条是编的、前台已标「示例数据」。检查完把 cases 改回 {} 再 build 一次即可撤掉。",
     "cases": {
-        "lamp-packaging-box": {
-            "visible": true,
-            "updated": "2026-12-01",
-            "items": [
-                {
-                    "platform": "抖音商城",
-                    "label": "已售",
-                    "value": "6.69万",
-                    "unit": "件",
-                    "extra": "评价 5992",
-                    "url": "https://v.douyin.com/wpM_LIhVRZ0/"
-                }
-            ]
-        },
         "tongbabe-kids-conditioner": {
             "visible": true,
             "updated": "2026-12-01",
