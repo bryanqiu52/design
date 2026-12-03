@@ -846,12 +846,16 @@ const projectsData = [
         "category": "packaging",
         "categoryName": "包装设计",
         "displayStyle": "B",
-        "subtitle": "",
         "image": "images/cases/3d打印耗材手提袋/两个袋子_333_1.webp",
         "gallery": [
             "images/cases/3d打印耗材手提袋/两个袋子_333_1.webp"
         ],
+        "subtitle": "",
         "description": "3d打印耗材手提袋（包装设计）设计案例，展示设计思路与视觉呈现。溪风设计 XIFOFLY 提供专业设计服务。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
         "tags": []
     },
     {
