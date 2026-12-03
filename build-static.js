@@ -608,6 +608,9 @@ let __seoExtra = 0;
         ents.forEach(function (en) {
             const abs = path.join(dir, en.name);
             if (en.isDirectory()) {
+                /* case/ 的条目上面已按 data.js 登记过；这里再扫会把「刚隐藏、待下面孤儿清理」
+                   的旧页面补回来，sitemap 里就留着一条该隐藏的案例。 */
+                if (prefix === '' && en.name === 'case') return;
                 if (en.name.charAt(0) === '.' || en.name === '_drafts' || en.name === 'vendor' || en.name === 'node_modules') return;
                 __walk(abs, prefix + en.name + '/');
             } else if (en.isFile() && en.name.toLowerCase().endsWith('.html') && en.name !== '404.html') {
