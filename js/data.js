@@ -247,12 +247,11 @@ const projectsData = [
         "id": 1788513859931,
         "slug": "3d-printer-a10",
         "sortOrder": 19,
-        "isTop": true,
+        "isTop": false,
         "title": "3D打印机 A10",
         "category": "3d",
         "categoryName": "3D渲染",
         "displayStyle": "B",
-        "subtitle": "",
         "image": "images/cases/A10/A10-01.gif",
         "gallery": [
             "images/cases/A10/A10-01.gif",
@@ -267,7 +266,12 @@ const projectsData = [
             "images/cases/A10/主图1.webp",
             "images/cases/A10/A10-01.webp"
         ],
+        "subtitle": "",
         "description": "3D打印机 A10（3D渲染）设计案例，展示设计思路与视觉呈现。溪风设计 XIFOFLY 提供专业设计服务。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
         "tags": []
     },
     {
@@ -465,7 +469,6 @@ const projectsData = [
         "category": "3d",
         "categoryName": "3D渲染",
         "displayStyle": "B",
-        "subtitle": "",
         "image": "images/cases/N4/N4-1-1.gif",
         "gallery": [
             "images/cases/N4/N4-1-1.gif",
@@ -499,7 +502,12 @@ const projectsData = [
             "images/cases/N4/A51.webp",
             "images/cases/N4/KG405.webp"
         ],
+        "subtitle": "",
         "description": "3D打印机 N4（3D渲染）设计案例，展示设计思路与视觉呈现。溪风设计 XIFOFLY 提供专业设计服务。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
         "tags": []
     },
     {
@@ -1329,12 +1337,11 @@ const projectsData = [
         "id": 1788837582372,
         "slug": "youbeichu-brand-ip",
         "sortOrder": 94,
-        "isTop": false,
+        "isTop": true,
         "title": "悠贝初品牌IP角色",
         "category": "branding",
         "categoryName": "品牌设计",
         "displayStyle": "A",
-        "subtitle": "IP角色",
         "image": "images/cases/悠贝初品牌（悠悠龙）/悠贝初品牌-悠悠龙-01.webp",
         "gallery": [
             "images/cases/悠贝初品牌（悠悠龙）/悠贝初品牌-悠悠龙-01.webp",
@@ -1357,7 +1364,12 @@ const projectsData = [
             "images/cases/悠贝初品牌（悠悠龙）/悠贝初品牌-悠悠龙-18.webp",
             "images/cases/悠贝初品牌（悠悠龙）/悠贝初品牌-悠悠龙-19.webp"
         ],
+        "subtitle": "IP角色",
         "description": "悠贝初品牌IP角色（品牌设计）设计案例，展示设计思路与视觉呈现。溪风设计 XIFOFLY 提供专业设计服务。",
+        "challenge": "",
+        "solution": "",
+        "results": [],
+        "features": [],
         "tags": []
     },
     {
@@ -1371,9 +1383,9 @@ const projectsData = [
         "displayStyle": "B",
         "image": "images/cases/童贝比 儿童护发素/01.webp",
         "gallery": [
-            "images/cases/童贝比 儿童护发素/01.webp"
-        ,
-            "images/cases/童贝比 儿童护发素/02.webp"],
+            "images/cases/童贝比 儿童护发素/01.webp",
+            "images/cases/童贝比 儿童护发素/02.webp"
+        ],
         "subtitle": "",
         "description": "童贝比 儿童护发素的包装设计与线上在售记录。拼多多 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
         "challenge": "",
@@ -1397,9 +1409,9 @@ const projectsData = [
         "displayStyle": "B",
         "image": "images/cases/童贝比 儿童面霜/01.webp",
         "gallery": [
-            "images/cases/童贝比 儿童面霜/01.webp"
-        ,
-            "images/cases/童贝比 儿童面霜/02.webp"],
+            "images/cases/童贝比 儿童面霜/01.webp",
+            "images/cases/童贝比 儿童面霜/02.webp"
+        ],
         "subtitle": "",
         "description": "童贝比 儿童面霜的包装设计与线上在售记录。拼多多 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
         "challenge": "",
@@ -1423,13 +1435,7 @@ const projectsData = [
         "displayStyle": "B",
         "image": "images/cases/童贝比 儿童绵羊油面霜/01.webp",
         "gallery": [
-            "images/cases/童贝比 儿童绵羊油面霜/01.webp",
-            "images/cases/童贝比 儿童绵羊油面霜/02.webp",
-            "images/cases/童贝比 儿童绵羊油面霜/03.webp",
-            "images/cases/童贝比 儿童绵羊油面霜/04.webp",
-            "images/cases/童贝比 儿童绵羊油面霜/05.webp",
-            "images/cases/童贝比 儿童绵羊油面霜/06.webp",
-            "images/cases/童贝比 儿童绵羊油面霜/07.webp"
+            "images/cases/童贝比 儿童绵羊油面霜/01.webp"
         ],
         "subtitle": "",
         "description": "童贝比 儿童绵羊油面霜的包装设计与线上在售记录。拼多多 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
@@ -1455,15 +1461,9 @@ const projectsData = [
         "image": "images/cases/Poemoon 牙套清洁片/01.webp",
         "gallery": [
             "images/cases/Poemoon 牙套清洁片/01.webp",
-            "images/cases/Poemoon 牙套清洁片/02.webp",
-            "images/cases/Poemoon 牙套清洁片/03.webp",
-            "images/cases/Poemoon 牙套清洁片/04.webp",
-            "images/cases/Poemoon 牙套清洁片/05.webp",
-            "images/cases/Poemoon 牙套清洁片/06.webp",
-            "images/cases/Poemoon 牙套清洁片/07.webp"
-        ,
             "images/cases/Poemoon 牙套清洁片/08.webp",
-            "images/cases/Poemoon 牙套清洁片/09.webp"],
+            "images/cases/Poemoon 牙套清洁片/09.webp"
+        ],
         "subtitle": "",
         "description": "Poemoon 牙套清洁片的包装设计与线上在售记录。拼多多 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
         "challenge": "",
@@ -1488,15 +1488,9 @@ const projectsData = [
         "image": "images/cases/Poemoon 男士私密清洗液/01.webp",
         "gallery": [
             "images/cases/Poemoon 男士私密清洗液/01.webp",
-            "images/cases/Poemoon 男士私密清洗液/02.webp",
-            "images/cases/Poemoon 男士私密清洗液/03.webp",
-            "images/cases/Poemoon 男士私密清洗液/04.webp",
-            "images/cases/Poemoon 男士私密清洗液/05.webp",
-            "images/cases/Poemoon 男士私密清洗液/06.webp",
-            "images/cases/Poemoon 男士私密清洗液/07.webp"
-        ,
             "images/cases/Poemoon 男士私密清洗液/08.webp",
-            "images/cases/Poemoon 男士私密清洗液/09.webp"],
+            "images/cases/Poemoon 男士私密清洗液/09.webp"
+        ],
         "subtitle": "",
         "description": "Poemoon 男士私密清洗液的包装设计与线上在售记录。拼多多 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
         "challenge": "",
@@ -1520,15 +1514,7 @@ const projectsData = [
         "displayStyle": "B",
         "image": "images/cases/Poemoon 青少年牙膏/01.webp",
         "gallery": [
-            "images/cases/Poemoon 青少年牙膏/01.webp",
-            "images/cases/Poemoon 青少年牙膏/02.webp",
-            "images/cases/Poemoon 青少年牙膏/03.webp",
-            "images/cases/Poemoon 青少年牙膏/04.webp",
-            "images/cases/Poemoon 青少年牙膏/05.webp",
-            "images/cases/Poemoon 青少年牙膏/06.webp",
-            "images/cases/Poemoon 青少年牙膏/07.webp",
-            "images/cases/Poemoon 青少年牙膏/08.webp",
-            "images/cases/Poemoon 青少年牙膏/09.webp"
+            "images/cases/Poemoon 青少年牙膏/01.webp"
         ],
         "subtitle": "",
         "description": "Poemoon 青少年牙膏的包装设计与线上在售记录。拼多多、京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
@@ -1554,9 +1540,8 @@ const projectsData = [
         "image": "images/cases/Poemoon 餐具果蔬净/01.webp",
         "gallery": [
             "images/cases/Poemoon 餐具果蔬净/01.webp",
-            "images/cases/Poemoon 餐具果蔬净/02.webp"
-        ,
-            "images/cases/Poemoon 餐具果蔬净/03.webp"],
+            "images/cases/Poemoon 餐具果蔬净/03.webp"
+        ],
         "subtitle": "",
         "description": "Poemoon 餐具果蔬净的包装设计与线上在售记录。拼多多、京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
         "challenge": "",
@@ -1581,9 +1566,8 @@ const projectsData = [
         "image": "images/cases/Poemoon 内衣洗衣液/01.webp",
         "gallery": [
             "images/cases/Poemoon 内衣洗衣液/01.webp",
-            "images/cases/Poemoon 内衣洗衣液/02.webp"
-        ,
-            "images/cases/Poemoon 内衣洗衣液/03.webp"],
+            "images/cases/Poemoon 内衣洗衣液/03.webp"
+        ],
         "subtitle": "",
         "description": "Poemoon 内衣洗衣液的包装设计与线上在售记录。拼多多、京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
         "challenge": "",
@@ -1607,9 +1591,9 @@ const projectsData = [
         "displayStyle": "B",
         "image": "images/cases/Poemoon 下水道驱虫剂/01.webp",
         "gallery": [
-            "images/cases/Poemoon 下水道驱虫剂/01.webp"
-        ,
-            "images/cases/Poemoon 下水道驱虫剂/02.webp"],
+            "images/cases/Poemoon 下水道驱虫剂/01.webp",
+            "images/cases/Poemoon 下水道驱虫剂/02.webp"
+        ],
         "subtitle": "",
         "description": "Poemoon 下水道驱虫剂的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
         "challenge": "",
@@ -1633,9 +1617,9 @@ const projectsData = [
         "displayStyle": "B",
         "image": "images/cases/Poemoon 爆炸盐/01.webp",
         "gallery": [
-            "images/cases/Poemoon 爆炸盐/01.webp"
-        ,
-            "images/cases/Poemoon 爆炸盐/02.webp"],
+            "images/cases/Poemoon 爆炸盐/01.webp",
+            "images/cases/Poemoon 爆炸盐/02.webp"
+        ],
         "subtitle": "",
         "description": "Poemoon 爆炸盐的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
         "challenge": "",
@@ -1660,10 +1644,8 @@ const projectsData = [
         "image": "images/cases/Poemoon 校服净/01.webp",
         "gallery": [
             "images/cases/Poemoon 校服净/01.webp",
-            "images/cases/Poemoon 校服净/02.webp",
-            "images/cases/Poemoon 校服净/03.webp"
-        ,
-            "images/cases/Poemoon 校服净/04.webp"],
+            "images/cases/Poemoon 校服净/04.webp"
+        ],
         "subtitle": "",
         "description": "Poemoon 校服净的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
         "challenge": "",
@@ -1687,9 +1669,9 @@ const projectsData = [
         "displayStyle": "B",
         "image": "images/cases/Poemoon 空调清洁剂/01.webp",
         "gallery": [
-            "images/cases/Poemoon 空调清洁剂/01.webp"
-        ,
-            "images/cases/Poemoon 空调清洁剂/02.webp"],
+            "images/cases/Poemoon 空调清洁剂/01.webp",
+            "images/cases/Poemoon 空调清洁剂/02.webp"
+        ],
         "subtitle": "",
         "description": "Poemoon 空调清洁剂的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
         "challenge": "",
@@ -1739,10 +1721,8 @@ const projectsData = [
         "image": "images/cases/Poemoon 真丝羊毛洗涤剂/01.webp",
         "gallery": [
             "images/cases/Poemoon 真丝羊毛洗涤剂/01.webp",
-            "images/cases/Poemoon 真丝羊毛洗涤剂/02.webp",
-            "images/cases/Poemoon 真丝羊毛洗涤剂/03.webp"
-        ,
-            "images/cases/Poemoon 真丝羊毛洗涤剂/04.webp"],
+            "images/cases/Poemoon 真丝羊毛洗涤剂/04.webp"
+        ],
         "subtitle": "",
         "description": "Poemoon 真丝羊毛洗涤剂的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
         "challenge": "",
@@ -1766,10 +1746,10 @@ const projectsData = [
         "displayStyle": "B",
         "image": "images/cases/Poemoon 美白牙膏/01.webp",
         "gallery": [
-            "images/cases/Poemoon 美白牙膏/01.webp"
-        ,
+            "images/cases/Poemoon 美白牙膏/01.webp",
             "images/cases/Poemoon 美白牙膏/02.webp",
-            "images/cases/Poemoon 美白牙膏/03.webp"],
+            "images/cases/Poemoon 美白牙膏/03.webp"
+        ],
         "subtitle": "",
         "description": "Poemoon 美白牙膏的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
         "challenge": "",
@@ -1793,9 +1773,9 @@ const projectsData = [
         "displayStyle": "B",
         "image": "images/cases/Poemoon 衣物消毒液/01.webp",
         "gallery": [
-            "images/cases/Poemoon 衣物消毒液/01.webp"
-        ,
-            "images/cases/Poemoon 衣物消毒液/02.webp"],
+            "images/cases/Poemoon 衣物消毒液/01.webp",
+            "images/cases/Poemoon 衣物消毒液/02.webp"
+        ],
         "subtitle": "",
         "description": "Poemoon 衣物消毒液的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
         "challenge": "",
@@ -1819,9 +1799,9 @@ const projectsData = [
         "displayStyle": "B",
         "image": "images/cases/Poemoon 消毒喷雾/01.webp",
         "gallery": [
-            "images/cases/Poemoon 消毒喷雾/01.webp"
-        ,
-            "images/cases/Poemoon 消毒喷雾/02.webp"],
+            "images/cases/Poemoon 消毒喷雾/01.webp",
+            "images/cases/Poemoon 消毒喷雾/02.webp"
+        ],
         "subtitle": "",
         "description": "Poemoon 消毒喷雾的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
         "challenge": "",
@@ -1845,11 +1825,11 @@ const projectsData = [
         "displayStyle": "B",
         "image": "images/cases/Poemoon 香型樟脑丸/01.webp",
         "gallery": [
-            "images/cases/Poemoon 香型樟脑丸/01.webp"
-        ,
+            "images/cases/Poemoon 香型樟脑丸/01.webp",
             "images/cases/Poemoon 香型樟脑丸/02.webp",
             "images/cases/Poemoon 香型樟脑丸/03.webp",
-            "images/cases/Poemoon 香型樟脑丸/04.webp"],
+            "images/cases/Poemoon 香型樟脑丸/04.webp"
+        ],
         "subtitle": "",
         "description": "Poemoon 香型樟脑丸的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
         "challenge": "",
@@ -1873,10 +1853,10 @@ const projectsData = [
         "displayStyle": "B",
         "image": "images/cases/Poemoon 蟑螂药饵剂/01.webp",
         "gallery": [
-            "images/cases/Poemoon 蟑螂药饵剂/01.webp"
-        ,
+            "images/cases/Poemoon 蟑螂药饵剂/01.webp",
             "images/cases/Poemoon 蟑螂药饵剂/02.webp",
-            "images/cases/Poemoon 蟑螂药饵剂/03.webp"],
+            "images/cases/Poemoon 蟑螂药饵剂/03.webp"
+        ],
         "subtitle": "",
         "description": "Poemoon 蟑螂药饵剂的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
         "challenge": "",
@@ -1900,11 +1880,11 @@ const projectsData = [
         "displayStyle": "B",
         "image": "images/cases/葛幸药房 医用疤痕贴/01.webp",
         "gallery": [
-            "images/cases/葛幸药房 医用疤痕贴/01.webp"
-        ,
+            "images/cases/葛幸药房 医用疤痕贴/01.webp",
             "images/cases/葛幸药房 医用疤痕贴/02.webp",
             "images/cases/葛幸药房 医用疤痕贴/03.webp",
-            "images/cases/葛幸药房 医用疤痕贴/04.webp"],
+            "images/cases/葛幸药房 医用疤痕贴/04.webp"
+        ],
         "subtitle": "",
         "description": "葛幸药房 医用疤痕贴的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
         "challenge": "",
@@ -1928,9 +1908,9 @@ const projectsData = [
         "displayStyle": "B",
         "image": "images/cases/葛幸药房 漱口水/01.webp",
         "gallery": [
-            "images/cases/葛幸药房 漱口水/01.webp"
-        ,
-            "images/cases/葛幸药房 漱口水/02.webp"],
+            "images/cases/葛幸药房 漱口水/01.webp",
+            "images/cases/葛幸药房 漱口水/02.webp"
+        ],
         "subtitle": "",
         "description": "葛幸药房 漱口水的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
         "challenge": "",
@@ -1979,9 +1959,9 @@ const projectsData = [
         "displayStyle": "B",
         "image": "images/cases/葛幸药房 烟酰胺香皂/01.webp",
         "gallery": [
-            "images/cases/葛幸药房 烟酰胺香皂/01.webp"
-        ,
-            "images/cases/葛幸药房 烟酰胺香皂/02.webp"],
+            "images/cases/葛幸药房 烟酰胺香皂/01.webp",
+            "images/cases/葛幸药房 烟酰胺香皂/02.webp"
+        ],
         "subtitle": "",
         "description": "葛幸药房 烟酰胺香皂的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
         "challenge": "",
@@ -2005,9 +1985,9 @@ const projectsData = [
         "displayStyle": "B",
         "image": "images/cases/葛幸药房 鼻腔喷雾剂/01.webp",
         "gallery": [
-            "images/cases/葛幸药房 鼻腔喷雾剂/01.webp"
-        ,
-            "images/cases/葛幸药房 鼻腔喷雾剂/02.webp"],
+            "images/cases/葛幸药房 鼻腔喷雾剂/01.webp",
+            "images/cases/葛幸药房 鼻腔喷雾剂/02.webp"
+        ],
         "subtitle": "",
         "description": "葛幸药房 鼻腔喷雾剂的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
         "challenge": "",
@@ -2030,9 +2010,9 @@ const projectsData = [
         "displayStyle": "B",
         "image": "images/cases/葛幸药房 灰指甲抑菌液/01.webp",
         "gallery": [
-            "images/cases/葛幸药房 灰指甲抑菌液/01.webp"
-        ,
-            "images/cases/葛幸药房 灰指甲抑菌液/02.webp"],
+            "images/cases/葛幸药房 灰指甲抑菌液/01.webp",
+            "images/cases/葛幸药房 灰指甲抑菌液/02.webp"
+        ],
         "subtitle": "",
         "description": "葛幸药房 灰指甲抑菌液的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
         "challenge": "",
@@ -2057,11 +2037,8 @@ const projectsData = [
         "image": "images/cases/葛幸药房 侧柏叶洗发皂/01.webp",
         "gallery": [
             "images/cases/葛幸药房 侧柏叶洗发皂/01.webp",
-            "images/cases/葛幸药房 侧柏叶洗发皂/02.webp",
-            "images/cases/葛幸药房 侧柏叶洗发皂/03.webp",
-            "images/cases/葛幸药房 侧柏叶洗发皂/04.webp"
-        ,
-            "images/cases/葛幸药房 侧柏叶洗发皂/05.webp"],
+            "images/cases/葛幸药房 侧柏叶洗发皂/05.webp"
+        ],
         "subtitle": "",
         "description": "葛幸药房 侧柏叶洗发皂的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
         "challenge": "",
@@ -2086,15 +2063,9 @@ const projectsData = [
         "image": "images/cases/葛幸药房 叶黄素蒸汽眼罩/01.webp",
         "gallery": [
             "images/cases/葛幸药房 叶黄素蒸汽眼罩/01.webp",
-            "images/cases/葛幸药房 叶黄素蒸汽眼罩/02.webp",
-            "images/cases/葛幸药房 叶黄素蒸汽眼罩/03.webp",
-            "images/cases/葛幸药房 叶黄素蒸汽眼罩/04.webp",
-            "images/cases/葛幸药房 叶黄素蒸汽眼罩/05.webp",
-            "images/cases/葛幸药房 叶黄素蒸汽眼罩/06.webp",
-            "images/cases/葛幸药房 叶黄素蒸汽眼罩/07.webp"
-        ,
             "images/cases/葛幸药房 叶黄素蒸汽眼罩/08.webp",
-            "images/cases/葛幸药房 叶黄素蒸汽眼罩/09.webp"],
+            "images/cases/葛幸药房 叶黄素蒸汽眼罩/09.webp"
+        ],
         "subtitle": "",
         "description": "葛幸药房 叶黄素蒸汽眼罩的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
         "challenge": "",
@@ -2118,9 +2089,9 @@ const projectsData = [
         "displayStyle": "B",
         "image": "images/cases/童贝比 婴儿护臀膏/01.webp",
         "gallery": [
-            "images/cases/童贝比 婴儿护臀膏/01.webp"
-        ,
-            "images/cases/童贝比 婴儿护臀膏/02.webp"],
+            "images/cases/童贝比 婴儿护臀膏/01.webp",
+            "images/cases/童贝比 婴儿护臀膏/02.webp"
+        ],
         "subtitle": "",
         "description": "童贝比 婴儿护臀膏的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
         "challenge": "",
@@ -2145,9 +2116,8 @@ const projectsData = [
         "image": "images/cases/童贝比 青少年内衣裤洗衣液/01.webp",
         "gallery": [
             "images/cases/童贝比 青少年内衣裤洗衣液/01.webp",
-            "images/cases/童贝比 青少年内衣裤洗衣液/02.webp"
-        ,
-            "images/cases/童贝比 青少年内衣裤洗衣液/03.webp"],
+            "images/cases/童贝比 青少年内衣裤洗衣液/03.webp"
+        ],
         "subtitle": "",
         "description": "童贝比 青少年内衣裤洗衣液的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
         "challenge": "",
@@ -2171,9 +2141,9 @@ const projectsData = [
         "displayStyle": "B",
         "image": "images/cases/童贝比 儿童奥拉氟牙膏/01.webp",
         "gallery": [
-            "images/cases/童贝比 儿童奥拉氟牙膏/01.webp"
-        ,
-            "images/cases/童贝比 儿童奥拉氟牙膏/02.webp"],
+            "images/cases/童贝比 儿童奥拉氟牙膏/01.webp",
+            "images/cases/童贝比 儿童奥拉氟牙膏/02.webp"
+        ],
         "subtitle": "",
         "description": "童贝比 儿童奥拉氟牙膏的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
         "challenge": "",
@@ -2197,9 +2167,9 @@ const projectsData = [
         "displayStyle": "B",
         "image": "images/cases/童贝比 生理盐水鼻腔喷雾/01.webp",
         "gallery": [
-            "images/cases/童贝比 生理盐水鼻腔喷雾/01.webp"
-        ,
-            "images/cases/童贝比 生理盐水鼻腔喷雾/02.webp"],
+            "images/cases/童贝比 生理盐水鼻腔喷雾/01.webp",
+            "images/cases/童贝比 生理盐水鼻腔喷雾/02.webp"
+        ],
         "subtitle": "",
         "description": "童贝比 生理盐水鼻腔喷雾的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
         "challenge": "",
@@ -2223,10 +2193,10 @@ const projectsData = [
         "displayStyle": "B",
         "image": "images/cases/童贝比 凡士林润肤乳/01.webp",
         "gallery": [
-            "images/cases/童贝比 凡士林润肤乳/01.webp"
-        ,
+            "images/cases/童贝比 凡士林润肤乳/01.webp",
             "images/cases/童贝比 凡士林润肤乳/02.webp",
-            "images/cases/童贝比 凡士林润肤乳/03.webp"],
+            "images/cases/童贝比 凡士林润肤乳/03.webp"
+        ],
         "subtitle": "",
         "description": "童贝比 凡士林润肤乳的包装设计与线上在售记录。京东 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
         "challenge": "",
@@ -2250,10 +2220,10 @@ const projectsData = [
         "displayStyle": "B",
         "image": "images/cases/童贝比 儿童洗发水/01.webp",
         "gallery": [
-            "images/cases/童贝比 儿童洗发水/01.webp"
-        ,
+            "images/cases/童贝比 儿童洗发水/01.webp",
             "images/cases/童贝比 儿童洗发水/02.webp",
-            "images/cases/童贝比 儿童洗发水/03.webp"],
+            "images/cases/童贝比 儿童洗发水/03.webp"
+        ],
         "subtitle": "",
         "description": "童贝比 儿童洗发水的包装设计与线上在售记录。京东、拼多多 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
         "challenge": "",
@@ -2277,9 +2247,9 @@ const projectsData = [
         "displayStyle": "B",
         "image": "images/cases/DR.VERYOCE 水杨酸沐浴露/01.webp",
         "gallery": [
-            "images/cases/DR.VERYOCE 水杨酸沐浴露/01.webp"
-        ,
-            "images/cases/DR.VERYOCE 水杨酸沐浴露/02.webp"],
+            "images/cases/DR.VERYOCE 水杨酸沐浴露/01.webp",
+            "images/cases/DR.VERYOCE 水杨酸沐浴露/02.webp"
+        ],
         "subtitle": "",
         "description": "DR.VERYOCE 水杨酸沐浴露的包装设计与线上在售记录。拼多多 前台可见在售数据，页面数据为人工抓取、按「数据截至」标注。",
         "challenge": "",
@@ -2304,14 +2274,11 @@ const projectsData = [
         "image": "images/cases/Poemoon 除螨喷雾/01.webp",
         "gallery": [
             "images/cases/Poemoon 除螨喷雾/01.webp",
-            "images/cases/Poemoon 除螨喷雾/02.webp",
-            "images/cases/Poemoon 除螨喷雾/03.webp",
-            "images/cases/Poemoon 除螨喷雾/04.webp"
-        ,
             "images/cases/Poemoon 除螨喷雾/05.webp",
             "images/cases/Poemoon 除螨喷雾/06.webp",
             "images/cases/Poemoon 除螨喷雾/07.webp",
-            "images/cases/Poemoon 除螨喷雾/08.webp"],
+            "images/cases/Poemoon 除螨喷雾/08.webp"
+        ],
         "subtitle": "",
         "description": "Poemoon 除螨喷雾的包装设计与线上在售记录。拼多多、京东 前台可见在售数据，数字为人工抓取、按「数据截至」标注。",
         "challenge": "",
@@ -2336,10 +2303,9 @@ const projectsData = [
         "image": "images/cases/童贝比 婴儿抚触油/01.webp",
         "gallery": [
             "images/cases/童贝比 婴儿抚触油/01.webp",
-            "images/cases/童贝比 婴儿抚触油/02.webp"
-        ,
             "images/cases/童贝比 婴儿抚触油/03.webp",
-            "images/cases/童贝比 婴儿抚触油/04.webp"],
+            "images/cases/童贝比 婴儿抚触油/04.webp"
+        ],
         "subtitle": "",
         "description": "童贝比 婴儿抚触油的包装设计与线上在售记录。京东 前台可见在售数据，数字为人工抓取、按「数据截至」标注。",
         "challenge": "",
@@ -2363,9 +2329,9 @@ const projectsData = [
         "displayStyle": "B",
         "image": "images/cases/DR.VERYOCE 果酸沐浴露/01.webp",
         "gallery": [
-            "images/cases/DR.VERYOCE 果酸沐浴露/01.webp"
-        ,
-            "images/cases/DR.VERYOCE 果酸沐浴露/02.webp"],
+            "images/cases/DR.VERYOCE 果酸沐浴露/01.webp",
+            "images/cases/DR.VERYOCE 果酸沐浴露/02.webp"
+        ],
         "subtitle": "",
         "description": "DR.VERYOCE 果酸沐浴露的包装设计，拼多多前台可见在售数据，数字为人工抓取、按「数据截至」标注。",
         "challenge": "",
@@ -2388,10 +2354,10 @@ const projectsData = [
         "displayStyle": "B",
         "image": "images/cases/DR.VERYOCE 青少年洁面慕斯/01.webp",
         "gallery": [
-            "images/cases/DR.VERYOCE 青少年洁面慕斯/01.webp"
-        ,
+            "images/cases/DR.VERYOCE 青少年洁面慕斯/01.webp",
             "images/cases/DR.VERYOCE 青少年洁面慕斯/02.webp",
-            "images/cases/DR.VERYOCE 青少年洁面慕斯/03.webp"],
+            "images/cases/DR.VERYOCE 青少年洁面慕斯/03.webp"
+        ],
         "subtitle": "",
         "description": "DR.VERYOCE 青少年洁面慕斯的包装设计，拼多多前台可见在售数据，数字为人工抓取、按「数据截至」标注。",
         "challenge": "",
@@ -2414,9 +2380,9 @@ const projectsData = [
         "displayStyle": "B",
         "image": "images/cases/DR.VERYOCE 学生氨基酸洗面奶/01.webp",
         "gallery": [
-            "images/cases/DR.VERYOCE 学生氨基酸洗面奶/01.webp"
-        ,
-            "images/cases/DR.VERYOCE 学生氨基酸洗面奶/02.webp"],
+            "images/cases/DR.VERYOCE 学生氨基酸洗面奶/01.webp",
+            "images/cases/DR.VERYOCE 学生氨基酸洗面奶/02.webp"
+        ],
         "subtitle": "",
         "description": "DR.VERYOCE 学生氨基酸洗面奶的包装设计，拼多多前台可见在售数据，数字为人工抓取、按「数据截至」标注。",
         "challenge": "",
@@ -2439,10 +2405,10 @@ const projectsData = [
         "displayStyle": "B",
         "image": "images/cases/DR.VERYOCE 多肽角蛋白 B5 发膜/01.webp",
         "gallery": [
-            "images/cases/DR.VERYOCE 多肽角蛋白 B5 发膜/01.webp"
-        ,
+            "images/cases/DR.VERYOCE 多肽角蛋白 B5 发膜/01.webp",
             "images/cases/DR.VERYOCE 多肽角蛋白 B5 发膜/02.webp",
-            "images/cases/DR.VERYOCE 多肽角蛋白 B5 发膜/03.webp"],
+            "images/cases/DR.VERYOCE 多肽角蛋白 B5 发膜/03.webp"
+        ],
         "subtitle": "",
         "description": "DR.VERYOCE 多肽角蛋白 B5 发膜的包装设计，拼多多前台可见在售数据，数字为人工抓取、按「数据截至」标注。",
         "challenge": "",
@@ -2465,9 +2431,9 @@ const projectsData = [
         "displayStyle": "B",
         "image": "images/cases/DR.VERYOCE 二硫化硒洗发水/01.webp",
         "gallery": [
-            "images/cases/DR.VERYOCE 二硫化硒洗发水/01.webp"
-        ,
-            "images/cases/DR.VERYOCE 二硫化硒洗发水/02.webp"],
+            "images/cases/DR.VERYOCE 二硫化硒洗发水/01.webp",
+            "images/cases/DR.VERYOCE 二硫化硒洗发水/02.webp"
+        ],
         "subtitle": "",
         "description": "DR.VERYOCE 二硫化硒洗发水的包装设计，拼多多前台可见在售数据，数字为人工抓取、按「数据截至」标注。",
         "challenge": "",
@@ -2483,16 +2449,16 @@ const projectsData = [
         "id": 1796112635449,
         "slug": "drveryoce-kids-shampoo",
         "sortOrder": 141,
-        "isTop": false,
+        "isTop": true,
         "title": "DR.VERYOCE 儿童氨基酸洗发水",
         "category": "packaging",
         "categoryName": "包装设计",
         "displayStyle": "B",
         "image": "images/cases/DR.VERYOCE 儿童氨基酸洗发水/01.webp",
         "gallery": [
-            "images/cases/DR.VERYOCE 儿童氨基酸洗发水/01.webp"
-        ,
-            "images/cases/DR.VERYOCE 儿童氨基酸洗发水/02.webp"],
+            "images/cases/DR.VERYOCE 儿童氨基酸洗发水/01.webp",
+            "images/cases/DR.VERYOCE 儿童氨基酸洗发水/02.webp"
+        ],
         "subtitle": "",
         "description": "DR.VERYOCE 儿童氨基酸洗发水 的包装设计，拼多多前台可见在售数据，数字为人工抓取、按「数据截至」标注。",
         "challenge": "",
