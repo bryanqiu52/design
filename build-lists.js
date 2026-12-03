@@ -80,8 +80,8 @@ function loadBlogIndex() {
 /* ---------- 片段生成 ---------- */
 
 /* ---------- 线上在售（case-sales.json）----------
-   列表卡只取「哪些平台在售」，不取数字：详情页顶部那条才是数字的家。
-   这是唯一数据源，详情页销售条（build-static.js 的 salesBar）读的也是它。 */
+   列表卡显示「平台 + 数字」，与详情页顶部那条同源：改 case-sales.json 两处一起变。
+   形态压成一行小字，不做大数字面板。 */
 function loadCaseLive() {
     const p = path.join(ROOT, 'case-sales.json');
     const map = {};
@@ -92,11 +92,18 @@ function loadCaseLive() {
         Object.keys(cases).forEach(slug => {
             const rec = cases[slug] || {};
             if (rec.visible === false) return;
-            const names = [];
+            /* 同一平台可能挂两条商品（不同规格/链接），不合并数字（会变成编数），
+               只把平台并成一项，数值之间用 / 隔开 */
+            const order = [];
+            const byPlat = {};
             (rec.items || []).forEach(it => {
-                if (it && it.platform && names.indexOf(it.platform) === -1) names.push(it.platform);
+                if (!it || !it.platform) return;
+                const num = (it.label ? it.label + ' ' : '') + (it.value || '') + (it.unit || '');
+                if (!byPlat[it.platform]) { byPlat[it.platform] = []; order.push(it.platform); }
+                byPlat[it.platform].push(num || '在售');
             });
-            if (names.length) map[slug] = names.join(' / ');
+            const bits = order.map(pl => pl + ' ' + byPlat[pl].join(' / '));
+            if (bits.length) map[slug] = bits.join(' ｜ ');
         });
     } catch (e) {
         console.warn('[列表静态化] case-sales.json 读取失败，列表不显示在售标记：' + e.message);
@@ -107,7 +114,7 @@ function loadCaseLive() {
 /* 列表卡副标题位：有在售平台就显示微标，没有就退回副标题 */
 function cardSubHtml(w, live) {
     if (live) {
-        return `            <p class="portfolio-item-live"><i></i>在售 · ${esc(live)}</p>`;
+        return `            <p class="portfolio-item-live" title="在售 · ${esc(live)}"><i></i>在售 · ${esc(live)}</p>`;
     }
     const sub = (w.subtitle || '').trim();
     return `            <p>${esc(sub)}</p>`;

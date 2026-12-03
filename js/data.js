@@ -880,33 +880,11 @@ const projectsData = [
         "solution": "",
         "results": [],
         "features": [],
-        "tags": [
-            "123",
-            "215521",
-            "2153634"
-        ],
+        "tags": [],
         "sales": {
             "visible": true,
             "updated": "2026-12-01",
-            "items": [
-                {
-                    "platform": "抖音商城",
-                    "label": "已售",
-                    "value": "6.69万",
-                    "unit": "件",
-                    "extra": "评价 5992",
-                    "url": "https://v.douyin.com/wpM_LIhVRZ0/"
-                },
-                {
-                    "platform": "京东",
-                    "label": "已售",
-                    "value": "8600+",
-                    "unit": "件",
-                    "extra": "评价 8600+",
-                    "url": "https://item.jd.com/10149688111955.html"
-                }
-            ],
-            "_备注": "示例数据：京东那条数字是编的，仅用于看表现层，填真链接前请替换"
+            "items": []
         }
     },
     {
