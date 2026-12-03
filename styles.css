@@ -2477,6 +2477,29 @@ html {
     overflow: hidden;
 }
 
+/* 列表卡上的「在售」微标：只要一行很轻的字，不出数字、不做徽章（数字留在详情页的佐证条里）。
+   放在副标题那个位置（电商案例的副标题本来就是空的），不新增高度层次。 */
+.portfolio-item-info p.portfolio-item-live {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: rgba(255, 255, 255, 0.38);
+    font-size: 0.72rem;
+    line-height: 1.4;
+    letter-spacing: 0.02em;
+    -webkit-line-clamp: unset;
+    line-clamp: unset;
+}
+
+.portfolio-item-info p.portfolio-item-live i {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--secondary);
+    opacity: 0.5;
+    flex: 0 0 auto;
+}
+
 .portfolio-item-link {
     display: inline-flex;
     align-items: center;

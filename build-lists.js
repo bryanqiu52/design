@@ -79,8 +79,42 @@ function loadBlogIndex() {
 
 /* ---------- 片段生成 ---------- */
 
+/* ---------- 线上在售（case-sales.json）----------
+   列表卡只取「哪些平台在售」，不取数字：详情页顶部那条才是数字的家。
+   这是唯一数据源，详情页销售条（build-static.js 的 salesBar）读的也是它。 */
+function loadCaseLive() {
+    const p = path.join(ROOT, 'case-sales.json');
+    const map = {};
+    if (!fs.existsSync(p)) return map;
+    try {
+        const j = JSON.parse(fs.readFileSync(p, 'utf8'));
+        const cases = (j && j.cases) || {};
+        Object.keys(cases).forEach(slug => {
+            const rec = cases[slug] || {};
+            if (rec.visible === false) return;
+            const names = [];
+            (rec.items || []).forEach(it => {
+                if (it && it.platform && names.indexOf(it.platform) === -1) names.push(it.platform);
+            });
+            if (names.length) map[slug] = names.join(' / ');
+        });
+    } catch (e) {
+        console.warn('[列表静态化] case-sales.json 读取失败，列表不显示在售标记：' + e.message);
+    }
+    return map;
+}
+
+/* 列表卡副标题位：有在售平台就显示微标，没有就退回副标题 */
+function cardSubHtml(w, live) {
+    if (live) {
+        return `            <p class="portfolio-item-live"><i></i>在售 · ${esc(live)}</p>`;
+    }
+    const sub = (w.subtitle || '').trim();
+    return `            <p>${esc(sub)}</p>`;
+}
+
 /* cases.html 的案例卡（结构与 renderWorks() 里生成的完全一致） */
-function caseCard(w, cat, visible) {
+function caseCard(w, cat, visible, live) {
     const href = w.slug ? 'case/' + w.slug : 'cases';
     const hidden = visible ? '' : ' style="display:none"';
     return `    <a href="${esc(href)}" class="portfolio-item" data-id="${esc(w.id)}"${hidden}>
@@ -92,7 +126,7 @@ function caseCard(w, cat, visible) {
         </div>
         <div class="portfolio-item-info">
             <h3>${esc(w.title)}</h3>
-            <p>${esc(w.subtitle || '')}</p>
+${cardSubHtml(w, live)}
             <span class="portfolio-item-link">
                 查看详情 <i class="fas fa-arrow-right"></i>
             </span>
@@ -231,8 +265,9 @@ function buildLists() {
 
     /* 案例：与 cases.html 的 sortProjects(projectsData) 同序，isTop 置顶优先 */
     const cases = data.sortProjects(data.projectsData).filter(w => w.slug);
+    const live = loadCaseLive();
     const casesHtml = cases.map((w, i) =>
-        caseCard(w, data.getCategoryName(w.category), i < CASES_PER_PAGE)
+        caseCard(w, data.getCategoryName(w.category), i < CASES_PER_PAGE, live[w.slug])
     ).join('\n');
     stat.counts.cases = cases.length;
 
