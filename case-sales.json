@@ -214,20 +214,6 @@
                 }
             ]
         },
-        "poemoon-sneaker-cleaner": {
-            "visible": true,
-            "updated": "2026-12-01",
-            "items": [
-                {
-                    "platform": "京东",
-                    "label": "评价",
-                    "value": "1000+",
-                    "unit": "条",
-                    "extra": "",
-                    "url": "https://item.jd.com/100232915075.html"
-                }
-            ]
-        },
         "poemoon-wool-detergent": {
             "visible": true,
             "updated": "2026-12-01",
@@ -323,20 +309,6 @@
                     "unit": "条",
                     "extra": "",
                     "url": "https://item.jd.com/100316754174.html"
-                }
-            ]
-        },
-        "gexing-scar-gel": {
-            "visible": true,
-            "updated": "2026-12-01",
-            "items": [
-                {
-                    "platform": "京东",
-                    "label": "评价",
-                    "value": "1万+",
-                    "unit": "条",
-                    "extra": "",
-                    "url": "https://item.jd.com/100385914436.html"
                 }
             ]
         },

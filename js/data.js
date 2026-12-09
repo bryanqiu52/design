@@ -46,7 +46,7 @@ const projectsData = [
             "images/cases/UI动画/加载动画.gif",
             "images/cases/UI动画/gif-icons-menu-transition-animations-distant-audio-recordings.gif",
             "images/cases/UI动画/gif-icons-menu-transition-animations-play.gif",
-            "images/cases/UI动画/iPhone-Mockup.gif",
+            "images/cases/UI动画/iPhone-Mockup.webp",
             "images/cases/UI动画/WIFI.gif"
         ],
         "subtitle": "",
@@ -252,11 +252,11 @@ const projectsData = [
         "category": "3d",
         "categoryName": "3D渲染",
         "displayStyle": "B",
-        "image": "images/cases/A10/A10-01.gif",
+        "image": "images/cases/A10/A10-01-anim.webp",
         "gallery": [
-            "images/cases/A10/A10-01.gif",
-            "images/cases/A10/未标题-3.gif",
-            "images/cases/A10/11月6日-1.gif",
+            "images/cases/A10/A10-01-anim.webp",
+            "images/cases/A10/未标题-3.webp",
+            "images/cases/A10/11月6日-1.webp",
             "images/cases/A10/背面.webp",
             "images/cases/A10/底部图.webp",
             "images/cases/A10/顶部图.webp",
@@ -408,9 +408,9 @@ const projectsData = [
         "category": "3d",
         "categoryName": "3D渲染",
         "displayStyle": "B",
-        "image": "images/cases/ET4/7月26日-1-1.gif",
+        "image": "images/cases/ET4/7月26日-1-1.webp",
         "gallery": [
-            "images/cases/ET4/7月26日-1-1.gif",
+            "images/cases/ET4/7月26日-1-1.webp",
             "images/cases/ET4/A1.webp",
             "images/cases/ET4/A2.webp",
             "images/cases/ET4/A3.webp",
@@ -469,9 +469,9 @@ const projectsData = [
         "category": "3d",
         "categoryName": "3D渲染",
         "displayStyle": "B",
-        "image": "images/cases/N4/N4-1-1.gif",
+        "image": "images/cases/N4/N4-1-1.webp",
         "gallery": [
-            "images/cases/N4/N4-1-1.gif",
+            "images/cases/N4/N4-1-1.webp",
             "images/cases/N4/N4-01.webp",
             "images/cases/N4/N4-03.webp",
             "images/cases/N4/N4-04.webp",
@@ -625,9 +625,9 @@ const projectsData = [
         "category": "3d",
         "categoryName": "3D渲染",
         "displayStyle": "B",
-        "image": "images/cases/VP05/Vp05纯渲染-1.gif",
+        "image": "images/cases/VP05/Vp05纯渲染-1.webp",
         "gallery": [
-            "images/cases/VP05/Vp05纯渲染-1.gif",
+            "images/cases/VP05/Vp05纯渲染-1.webp",
             "images/cases/VP05/1-2.webp",
             "images/cases/VP05/1-3.webp",
             "images/cases/VP05/1-4.webp",
@@ -857,11 +857,6 @@ const projectsData = [
         "results": [],
         "features": [],
         "tags": [],
-        "sales": {
-            "visible": true,
-            "updated": "2026-12-03",
-            "items": []
-        },
         "hidden": true
     },
     {
@@ -890,12 +885,7 @@ const projectsData = [
         "solution": "",
         "results": [],
         "features": [],
-        "tags": [],
-        "sales": {
-            "visible": false,
-            "updated": "",
-            "items": []
-        }
+        "tags": []
     },
     {
         "id": 1788513859952,
@@ -1462,12 +1452,7 @@ const projectsData = [
             "Pomoon",
             "口腔",
             "清洁"
-        ],
-        "sales": {
-            "visible": false,
-            "updated": "",
-            "items": []
-        }
+        ]
     },
     {
         "id": 1796110571624,
