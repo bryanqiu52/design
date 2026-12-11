@@ -576,28 +576,4 @@
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
-    <url>
-        <loc>https://www.xifofly.com/blog/packaging-design</loc>
-        <lastmod>2024-01-05</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
-    </url>
-    <url>
-        <loc>https://www.xifofly.com/blog/ecommerce-design</loc>
-        <lastmod>2024-01-01</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
-    </url>
-    <url>
-        <loc>https://www.xifofly.com/blog/brand-vi-guide</loc>
-        <lastmod>2023-12-28</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
-    </url>
-    <url>
-        <loc>https://www.xifofly.com/blog/color-theory</loc>
-        <lastmod>2023-12-20</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
-    </url>
 </urlset>
