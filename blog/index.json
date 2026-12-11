@@ -1,5 +1,21 @@
 [
     {
+        "slug": "packaging-dieline-guide",
+        "fileName": "packaging-dieline-guide.md",
+        "title": "包装盒刀版图怎么看？三种线、七个面，一次说清",
+        "date": "2026-12-11",
+        "category": "包装设计",
+        "author": "溪风设计",
+        "cover": "images/blog/posts/packaging-dieline-guide/cover.webp",
+        "coverAlt": "暖黄纸纹背景，戴白帽、圆框眼镜、系绿三角巾的少年俯身指向桌上一张摊开的包装盒展开图，右上角错位叠压的撕纸白卡上写着包装刀版图怎么看",
+        "excerpt": "客户发来一个 ai 文件，满屏实线虚线，问能不能直接印。这张图不是给人看的，是给模切机看的。裁切、压痕、出血各管一件事，七个面里哪块永远见不到光，这篇文章把一张刀版图从头到尾走一遍。",
+        "tags": [
+            "包装",
+            "印刷工艺",
+            "品牌视觉"
+        ]
+    },
+    {
         "slug": "mascot-vs-brand-ip",
         "fileName": "mascot-vs-brand-ip.md",
         "title": "吉祥物和品牌 IP 的区别：1000 个品牌骑同一匹马之后",
