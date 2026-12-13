@@ -1,6 +1,22 @@
 // 自动生成，请勿手动编辑。单一数据源=blog/posts/*.md
 window.__blogIndex = [
     {
+        "slug": "brand-vi-checklist",
+        "fileName": "brand-vi-checklist.md",
+        "title": "品牌VI到底包括什么：一份能照着做的清单",
+        "date": "2026-12-13",
+        "category": "品牌视觉",
+        "author": "溪风设计",
+        "cover": "images/blog/posts/brand-vi-checklist/cover.webp",
+        "coverAlt": "撕纸贴纸风封面，左侧办公桌上摊开一本品牌手册与色卡，右侧分色大标题「品牌VI到底包括什么」，下方撕纸白卡带引号长句为「册子可以很厚，数字不对等于没做」，少年站在标题旁手指向「VI」",
+        "excerpt": "VI 不是 logo 加名片。一套能用的 VI 分基础系统与应用系统两层，真正值钱的是里面那些数字：安全空间以什么为单位、最小尺寸给到多少、色值齐不齐。这份清单可以逐条对照。",
+        "tags": [
+            "品牌视觉",
+            "视觉系统",
+            "品牌手册"
+        ]
+    },
+    {
         "slug": "layout-four-levels",
         "fileName": "layout-four-levels.md",
         "title": "版式设计到底在排什么：四个层级定完，页面就不乱",
