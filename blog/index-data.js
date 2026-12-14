@@ -1,6 +1,22 @@
 // 自动生成，请勿手动编辑。单一数据源=blog/posts/*.md
 window.__blogIndex = [
     {
+        "slug": "ecommerce-detail-order",
+        "fileName": "ecommerce-detail-order.md",
+        "title": "电商详情页的信息顺序：先说什么，后说什么",
+        "date": "2026-12-14",
+        "category": "电商视觉",
+        "author": "溪风设计",
+        "cover": "images/blog/posts/ecommerce-detail-order/cover.webp",
+        "coverAlt": "撕纸贴纸风封面，左侧办公桌上摊开一卷打印的详情页长图与一部手机界面，右侧手撕纸大标题分两行「详情页／信息顺序！」，「顺序」与感叹号为橙；下方四张米白小纸条写「首屏」「比例」「证明」「顺序」，再下方撕纸白卡带引号长句为「顾客不是没耐心，是你的顺序没排对」，少年站在最右手指向标题第二行",
+        "excerpt": "详情页的顺序不是排版，是问题被回答的先后。首屏回答是不是它，中段回答值不值、信不信，尾段回答麻不麻烦。注意力按屏衰减的数据和平台尺寸规范，决定了这套顺序怎么落。",
+        "tags": [
+            "页面优化",
+            "信息架构",
+            "视觉营销"
+        ]
+    },
+    {
         "slug": "brand-vi-checklist",
         "fileName": "brand-vi-checklist.md",
         "title": "品牌VI到底包括什么：一份能照着做的清单",
