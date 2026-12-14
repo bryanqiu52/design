@@ -88,6 +88,24 @@ function srcsetOf(src, sizes) {
     return ` srcset="${esc(relSmall)} 800w, ${esc(s)} ${w}w" sizes="${esc(sizes || '(max-width: 900px) 100vw, 900px')}"`;
 }
 
+/* ---------- 正文图补 srcset（2026-12-14）----------
+ * 正文图有三条渲染路径（marked 原生 img、预渲染的 img-row、fig+figcaption），
+ * 都没有走 srcsetOf，导致 pN-800w.webp 全部成了没人引用的死文件
+ * （素材中心会把它们显示成「未使用」，那是真的没引用，不是误报）。
+ * 这里在正文 HTML 出来后统一补一遍：只处理 <img src="….webp"> 且没有 srcset 的，
+ * 800w 变体不存在 / 宽度 ≤800（srcsetOf 自带兜底）就原样不动。
+ * 封面与侧栏封面在模板里已经带 srcset，不会重复命中。 */
+function addSrcsetToImgs(html) {
+    return String(html || '').replace(/<img\s+([^>]*?)>/g, (tag, attrs) => {
+        if (/srcset=/i.test(tag)) return tag;
+        const m = /src="([^"]+\.webp)"/i.exec(tag);
+        if (!m) return tag;
+        const add = srcsetOf(m[1], '(max-width: 900px) 100vw, 900px');
+        if (!add) return tag;
+        return '<img ' + attrs + add + '>';
+    });
+}
+
 /* 极简 frontmatter 解析：--- 包裹的 key: value（值可带引号） */
 function parseFrontmatter(raw) {
     const m = raw.match(/^---\s*\r?\n([\s\S]*?)\r?\n---\s*\r?\n?/);
@@ -197,7 +215,7 @@ function renderMarkdown(body) {
         } catch (e) { html = null; }
     }
     if (html == null) html = '<pre>' + esc(src) + '</pre>';
-    return processBlkMarkers(normalizeTaskList(html));
+    return addSrcsetToImgs(processBlkMarkers(normalizeTaskList(html)));
 }
 
 /* 给任务列表项加 task-list-item 类（marked 只输出 <li><input ...>），
