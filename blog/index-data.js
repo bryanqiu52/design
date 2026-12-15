@@ -1,6 +1,22 @@
 // 自动生成，请勿手动编辑。单一数据源=blog/posts/*.md
 window.__blogIndex = [
     {
+        "slug": "design-brief-checklist",
+        "fileName": "design-brief-checklist.md",
+        "title": "设计需求说不清，会让项目多走几步：一份需求清单",
+        "date": "2026-12-16",
+        "category": "设计生意",
+        "author": "溪风设计",
+        "cover": "images/blog/posts/design-brief-checklist/cover.webp",
+        "coverAlt": "撕纸贴纸风封面，米黄底；右侧手撕纸主标三行「设计需求」「说不清」「多走三步」，需求为墨黑、说不清为深青蓝、多走三步为橙并带手绘感叹号；主标下方四张米白小撕纸写着目标、范围、素材、验收，各带一个线条图标；左侧手撕白卡带引号写着一句「改的不是设计，是没交代的那几条」，关键词橙，下面一道黄荧光划痕；桌面上摊着需求单样张、便签与铅笔，小风站在最右手指向主标",
+        "excerpt": "设计需求说不清，代价不在签单那一刻，而在后面每一次返工。把背景、受众、范围、素材、约束、验收这六栏写下来，十个问句就能把一句意向变成能直接开工的输入。",
+        "tags": [
+            "设计需求",
+            "甲方沟通",
+            "设计流程"
+        ]
+    },
+    {
         "slug": "ux-five-layers-self-check",
         "fileName": "ux-five-layers-self-check.md",
         "title": "用户体验五要素怎么用：从战略层到表现层的自检",
