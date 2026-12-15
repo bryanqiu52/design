@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<base href="../"/>
+<title>用户体验五要素怎么用：从战略层到表现层的自检 - 溪风设计 XIFOFLY</title>
+<meta name="description" content="五要素不是五个体验维度，而是五层设计工作：战略、范围、结构、框架、表现。上一层没定完，下一层就没有判据。这篇给每层一句自检问法，用来判断一个问题该在哪一层解决。"/>
+<meta name="keywords" content="用户体验五要素怎么用：从战略层到表现层的自检,UI与数字产品,用户体验,交互设计,设计方法,溪风设计,XIFOFLY"/>
+<meta property="og:title" content="用户体验五要素怎么用：从战略层到表现层的自检"/>
+<meta property="og:description" content="五要素不是五个体验维度，而是五层设计工作：战略、范围、结构、框架、表现。上一层没定完，下一层就没有判据。这篇给每层一句自检问法，用来判断一个问题该在哪一层解决。"/>
+<meta property="og:type" content="article"/>
+<meta property="og:url" content="https://www.xifofly.com/blog/ux-five-layers-self-check"/>
+<meta property="og:image" content="https://www.xifofly.com/images/blog/posts/ux-five-layers-self-check/cover.webp"/>
+<meta property="og:image:alt" content="撕纸贴纸风封面，浅雾蓝灰底；右侧手撕纸大标题两行「用户／体验」「五层／自检！」，体验为深青蓝，自检与感叹号为橙；下方四张米白纸条分别写战略、范围、结构、表现并各带一个线条图标，再下方白撕纸卡带引号写着「界面做完才发现，战略从头就没定」；左侧办公桌摊着线框图与网格纸，小风站在最右边手指向标题第二行"/>
+<meta property="og:site_name" content="溪风设计 XIFOFLY"/>
+<meta property="og:locale" content="zh_CN"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<link rel="canonical" href="https://www.xifofly.com/blog/ux-five-layers-self-check"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"用户体验五要素怎么用：从战略层到表现层的自检","description":"五要素不是五个体验维度，而是五层设计工作：战略、范围、结构、框架、表现。上一层没定完，下一层就没有判据。这篇给每层一句自检问法，用来判断一个问题该在哪一层解决。","datePublished":"2026-12-15","dateModified":"2026-12-14","articleSection":"UI与数字产品","keywords":"UI与数字产品,用户体验,交互设计,设计方法","wordCount":2014,"inLanguage":"zh-CN","author":{"@type":"Person","name":"溪风设计"},"publisher":{"@type":"Organization","name":"深圳市龙华区溪风设计工作室","url":"https://www.xifofly.com"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.xifofly.com/blog/ux-five-layers-self-check"},"image":["https://www.xifofly.com/images/blog/posts/ux-five-layers-self-check/cover.webp"]}</script>
+<link href="vendor/fontawesome/css/all.min.css" rel="stylesheet"/>
+<link href="styles.css" rel="stylesheet"/>
+<link rel="icon" id="site-favicon"/>
+</head>
+<body>
+<canvas id="spark-canvas"></canvas>
+<script src="js/spark.js"></script>
+
+<div id="site-nav"></div>
+
+<article class="blog-detail" id="blogDetail">
+    <header class="blog-detail-header">
+        <div class="container">
+            <nav class="breadcrumb" aria-label="面包屑导航">
+                <a href="./">首页</a>
+                <span class="breadcrumb-sep">›</span>
+                <a href="blog">博客</a>
+                <span class="breadcrumb-sep">›</span>
+                <span class="breadcrumb-current">用户体验五要素怎么用：从战略层到表现层的自检</span>
+            </nav>
+            <span class="blog-detail-category">UI与数字产品</span>
+            <h1>用户体验五要素怎么用：从战略层到表现层的自检</h1>
+            <div class="blog-detail-meta">
+                <span class="blog-detail-author">
+                    <span class="author-avatar">溪</span>
+                    溪风设计
+                </span>
+                <span class="meta-dot">·</span>
+                <span class="blog-detail-date"><i class="far fa-calendar-alt"></i> 2026 - 12 15</span>
+                <span class="meta-dot">·</span>
+                <span class="blog-detail-readtime"><i class="far fa-clock"></i> 7 分钟阅读</span>
+            </div>
+            <div class="blog-detail-tags">
+                <span class="blog-tag">用户体验</span>
+                <span class="blog-tag">交互设计</span>
+                <span class="blog-tag">设计方法</span>
+            </div>
+        </div>
+    </header>
+
+    <div class="blog-detail-image" id="blog-start">
+        <img src="images/blog/posts/ux-five-layers-self-check/cover.webp" srcset="images/blog/posts/ux-five-layers-self-check/cover-800w.webp 800w, images/blog/posts/ux-five-layers-self-check/cover.webp 2000w" sizes="(max-width: 900px) 100vw, 900px" alt="撕纸贴纸风封面，浅雾蓝灰底；右侧手撕纸大标题两行「用户／体验」「五层／自检！」，体验为深青蓝，自检与感叹号为橙；下方四张米白纸条分别写战略、范围、结构、表现并各带一个线条图标，再下方白撕纸卡带引号写着「界面做完才发现，战略从头就没定」；左侧办公桌摊着线框图与网格纸，小风站在最右边手指向标题第二行"
+             onerror="this.style.display='none'; let p=this.closest('.blog-detail-image'); if(p) p.classList.add('img-placeholder');">
+    </div>
+
+    <div class="container article-container">
+        <div class="blog-detail-wrapper">
+            <section class="blog-detail-content">
+<p class="blog-lead">用户体验五要素是 Jesse James Garrett 在《The Elements of User Experience》里提出的分层模型：战略层、范围层、结构层、框架层、表现层，由抽象走向具体。它常被当成五个「体验维度」来讲——好用、好看、有情感——但原书讲的是设计工作的分层，不是评价指标。每一层回答的问题不同，上一层没定完，下一层就没有判据。</p>
+<p>这个区别在项目里很具体。混淆两层，最常见的表现是：视觉稿改到第三版，才有人问「这产品到底替谁解决什么问题」，而这个问题本该在第一轮就答完。</p>
+<h2 id="blog-sec-0">为什么五层比一套界面规范更早决定项目走向</h2>
+<p>模型有两个前提值得先说。第一，五层是构建顺序，原书里专门有一节叫「自下而上构建」：战略层的问题没答清楚，范围层的功能清单就是猜的。第二，每一层都要同时照顾「产品目标」与「用户需求」这重两面性：只讲用户需求会做成情怀，只讲商业目标会做成推销。</p>
+<p>落到实际项目，代价是分层的。改一处配色是几小时的事；改一条导航路径要重画框架；改信息结构要动内容归类；改「这产品到底解决什么问题」，等于把前面所有产物推翻。所以五层的用法不是「填五个格子」，而是判断一件事该在哪一层解决。</p>
+<p>粗线可以这样分：动配色、字体、留白，是表现层；动按钮位置、导航分组、信息排版，是框架层；动用户路径、内容归类、错误提示，是结构层；动做哪些功能、砍哪些功能，是范围层；动替谁解决什么、怎么算成功，是战略层。</p>
+<h2 id="blog-sec-1">五要素各管什么</h2>
+<table>
+<thead>
+<tr>
+<th align="left">层</th>
+<th align="left">原书用词</th>
+<th align="left">管什么</th>
+<th align="left">常见产出</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">战略层</td>
+<td align="left">Strategy</td>
+<td align="left">产品目标（商业目标、品牌识别、成功指标）与用户需求（用户细分、可用性与用户研究）</td>
+<td align="left">定位一句话、成功指标</td>
+</tr>
+<tr>
+<td align="left">范围层</td>
+<td align="left">Scope</td>
+<td align="left">功能需求与内容需求：做什么、不做什么、做到什么程度</td>
+<td align="left">功能清单、内容清单</td>
+</tr>
+<tr>
+<td align="left">结构层</td>
+<td align="left">Structure</td>
+<td align="left">交互设计与信息架构：概念模型、错误处理、内容如何结构化与归类</td>
+<td align="left">流程图、信息结构</td>
+</tr>
+<tr>
+<td align="left">框架层</td>
+<td align="left">Skeleton</td>
+<td align="left">界面设计、导航设计、信息设计；这一层常见的成稿是线框图</td>
+<td align="left">线框、导航结构</td>
+</tr>
+<tr>
+<td align="left">表现层</td>
+<td align="left">Surface</td>
+<td align="left">视觉设计：配色、字体，最终看到的样子</td>
+<td align="left">视觉稿</td>
+</tr>
+</tbody></table>
+<p><img src="images/blog/posts/ux-five-layers-self-check/p1.webp" alt="用户体验五要素的分层结构：战略层在底、表现层在顶，越往上越具体；每层只回答一个层级的问题" srcset="images/blog/posts/ux-five-layers-self-check/p1-800w.webp 800w, images/blog/posts/ux-five-layers-self-check/p1.webp 1600w" sizes="(max-width: 900px) 100vw, 900px"></p>
+<p>有两处常被简化掉。结构层其实是两件事叠在一起——交互设计管「路径怎么走」，信息架构管「内容怎么摆」；错误处理也归在这一层，不是做到表现层时报个红字就算完。框架层同样是三件：界面、导航、信息设计各有各的活。</p>
+<p>范围也不同：界面设计主要落在表现层，而体验设计覆盖全程。把「做界面」当成「做体验」，项目就会在框架层和表现层之间反复打转，因为真正没答完的问题还在上面两层。</p>
+<p>结构层还能往下接一层更实的东西：内容被分成几组、组里怎么排先后。这和 <a href="/blog/ecommerce-detail-order.html">/blog/ecommerce-detail-order.html</a> 里讲的顺序是同一条逻辑——排的是问题被回答的先后，不是你想说的轻重。</p>
+<h2 id="blog-sec-2">怎么判断：每层只问一句</h2>
+<p>自检不是打分，是确认「这一层的话说完了没有」。每层给一句能当场回答的问法：</p>
+<ul>
+<li><strong>战略层</strong>：把品牌名和品类遮掉，还能说出这产品替谁解决什么问题吗？说不出，说明后面的工作都在按想象的用户在推。</li>
+<li><strong>范围层</strong>：功能清单里，哪一条删掉不影响上面那句话？删不掉的才算必需。每条都「必须有」，等于没做取舍。</li>
+<li><strong>结构层</strong>：画得出用户第一次进来的完整路径吗——入口、关键判断点、走不通时去哪？画不出，就是让用户在界面里自己猜。</li>
+<li><strong>框架层</strong>：把颜色全部去掉只留线框，一个没参与过这项目的人还知道先点哪里吗？</li>
+<li><strong>表现层</strong>：给一个没听过这品牌的人看，能说出是什么行业、什么调性吗？说不对，视觉就只停在好看。</li>
+</ul>
+<p>这五句的用处在于定位。同一个抱怨——「用户不会用」——可能落在任何一层：入口藏了是框架层，路径绕了是结构层，功能太多是范围层，做给了错的人是战略层。先定位，再改，才不至于用换配色的办法去修一个战略问题。</p>
+<p><img src="images/blog/posts/ux-five-layers-self-check/p2.webp" alt="同一句「用户不会用」按层归口：框架层对应找不到，结构层对应走不通，范围层对应用不完，战略层对应用不上" srcset="images/blog/posts/ux-five-layers-self-check/p2-800w.webp 800w, images/blog/posts/ux-five-layers-self-check/p2.webp 1600w" sizes="(max-width: 900px) 100vw, 900px"></p>
+<h2 id="blog-sec-3">四个最常见的误用</h2>
+<p><strong>从表现层倒推。</strong> 先出视觉稿，再补需求和路径。稿子越漂亮，越没人愿意回头改上面几层，最后是拿一套好看的界面去装一个没想清楚的产品。</p>
+<p><strong>把五层当五个阶段或五个岗位。</strong> 原书的口径很明确：层与层之间有重叠和反复，分层讲的是问题归口，不是流水线。拆成「战略组交战略层、视觉组交表现层」，等于把判断切碎，谁也不对整体负责。</p>
+<p><strong>范围层只写做，不写不做。</strong> 范围层的另一半是边界。没写清不做什么，后面每个「顺手加一下」都要在结构层和框架层里重排一遍。</p>
+<p><strong>用线框代替路径。</strong> 线框能让人「找得到」，但决定「走得通」的是结构层。框架层画得再细，把一条该砍的路径画上去，也只是把错做得很精确。</p>
+<p>版式上的同类问题在 <a href="/blog/layout-four-levels.html">/blog/layout-four-levels.html</a> 里说过：层级没定完，第一版一定被毙。而视觉层要和品牌对得上，<a href="/blog/brand-vi-checklist.html">/blog/brand-vi-checklist.html</a> 那份清单管的就是这一层的前置条件。</p>
+<h2 id="blog-sec-4">结论</h2>
+<p>用户体验五要素的用法，是把「这问题该谁答」变成一句能说出口的话：配色问题不要开会讨论战略，战略没定也不要指望靠线框蒙混。五层从上到下各守一个问题，每层答完再往下走，界面反而会变简单——因为该在上面解决的，没有拖到像素这一层。</p>
+
+            </section>
+
+            <aside class="blog-sidebar">
+
+                <nav class="sidebar-section toc" id="blogToc">
+                    <h3><i class="fas fa-list-ul"></i> 文章目录</h3>
+                    <ul>
+                        <li class="toc-top"><a href="#blog-start">开篇</a></li>
+                        <li class="toc-h2"><a href="#blog-sec-0">为什么五层比一套界面规范更早决定项目走向</a></li>
+                        <li class="toc-h2"><a href="#blog-sec-1">五要素各管什么</a></li>
+                        <li class="toc-h2"><a href="#blog-sec-2">怎么判断：每层只问一句</a></li>
+                        <li class="toc-h2"><a href="#blog-sec-3">四个最常见的误用</a></li>
+                        <li class="toc-h2"><a href="#blog-sec-4">结论</a></li>
+                    </ul>
+                </nav>
+            </aside>
+        </div>
+    </div>
+
+    <section class="blog-detail-end">
+        <div class="container">
+            <nav class="blog-pager" aria-label="上一篇 / 下一篇">
+                <a class="blog-pager-link prev" href="blog/ecommerce-detail-order">
+                    <span class="pager-label"><i class="fas fa-arrow-left"></i> 上一篇</span>
+                    <span class="pager-title">电商详情页的信息顺序：先说什么，后说什么</span>
+                </a>
+                <span class="blog-pager-link placeholder"></span>
+            </nav>
+            <div class="related-posts">
+                <h3 class="related-posts-title"><i class="fas fa-file-alt"></i> 相关文章</h3>
+                <div class="related-posts-grid">
+
+                        <a href="blog/ecommerce-detail-order" class="sidebar-post-item related-post">
+                            <div class="sidebar-post-image">
+                                <img src="images/blog/posts/ecommerce-detail-order/cover.webp" srcset="images/blog/posts/ecommerce-detail-order/cover-800w.webp 800w, images/blog/posts/ecommerce-detail-order/cover.webp 2000w" sizes="(max-width: 900px) 30vw, 280px" alt="撕纸贴纸风封面，左侧办公桌上摊开一卷打印的详情页长图与一部手机界面，右侧手撕纸大标题分两行「详情页／信息顺序！」，「顺序」与感叹号为橙；下方四张米白小纸条写「首屏」「比例」「证明」「顺序」，再下方撕纸白卡带引号长句为「顾客不是没耐心，是你的顺序没排对」，少年站在最右手指向标题第二行" loading="lazy">
+                            </div>
+                            <div class="sidebar-post-info">
+                                <span class="sidebar-post-category">电商视觉</span>
+                                <h4>电商详情页的信息顺序：先说什么，后说什么</h4>
+                            </div>
+                        </a>
+
+                        <a href="blog/brand-vi-checklist" class="sidebar-post-item related-post">
+                            <div class="sidebar-post-image">
+                                <img src="images/blog/posts/brand-vi-checklist/cover.webp" srcset="images/blog/posts/brand-vi-checklist/cover-800w.webp 800w, images/blog/posts/brand-vi-checklist/cover.webp 2000w" sizes="(max-width: 900px) 30vw, 280px" alt="撕纸贴纸风封面，左侧办公桌上摊开一本品牌手册与色卡，右侧分色大标题「品牌VI到底包括什么」，下方撕纸白卡带引号长句为「册子可以很厚，数字不对等于没做」，少年站在标题旁手指向「VI」" loading="lazy">
+                            </div>
+                            <div class="sidebar-post-info">
+                                <span class="sidebar-post-category">品牌视觉</span>
+                                <h4>品牌VI到底包括什么：一份能照着做的清单</h4>
+                            </div>
+                        </a>
+
+                        <a href="blog/layout-four-levels" class="sidebar-post-item related-post">
+                            <div class="sidebar-post-image">
+                                <img src="images/blog/posts/layout-four-levels/cover.webp" srcset="images/blog/posts/layout-four-levels/cover-800w.webp 800w, images/blog/posts/layout-four-levels/cover.webp 2000w" sizes="(max-width: 900px) 30vw, 280px" alt="撕纸拼贴风封面，左侧为设计师工作台样张与网格纸，右侧两行分色标题版式设计四个层级，四条撕纸词条标字号行距行长相距并各配一个语义图标，下方撕纸白卡带引号长句为层级没定完，少年在右手指向标题" loading="lazy">
+                            </div>
+                            <div class="sidebar-post-info">
+                                <span class="sidebar-post-category">平面设计</span>
+                                <h4>版式设计到底在排什么：四个层级定完，页面就不乱</h4>
+                            </div>
+                        </a>
+                </div>
+            </div>
+            <div class="blog-end-back">
+                <a href="blog" class="btn btn-outline">
+                    <i class="fas fa-arrow-left"></i> 返回博客列表
+                </a>
+            </div>
+        </div>
+    </section>
+</article>
+
+<div id="site-footer"></div>
+
+<script src="js/config.js"></script>
+<script src="js/site-ui.js"></script>
+<script src="js/seo.js"></script>
+<script src="js/spark.js"></script>
+<script>
+/* 目录点击平滑滚动 + 滚动高亮（静态页内联，无需额外文件） */
+(function () {
+    var toc = document.getElementById('blogToc');
+    if (!toc) return;
+    var links = toc.querySelectorAll('a');
+    links.forEach(function (a) {
+        a.addEventListener('click', function (e) {
+            e.preventDefault();
+            var id = a.getAttribute('href').slice(1);
+            var el = document.getElementById(id);
+            if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+    });
+    var headings = Array.prototype.slice.call(document.querySelectorAll('.blog-detail-content h2, .blog-detail-content h3'));
+    /* 顶部那条「开篇」：还没滚到第一个小标题时点亮它 */
+    var startLink = toc.querySelector('a[href="#blog-start"]');
+    var firstH = headings[0] || null;
+    function syncTop() {
+        if (!startLink) return;
+        var t = firstH ? firstH.getBoundingClientRect().top : 1e9;
+        if (t > 120) {
+            links.forEach(function (a) { a.classList.remove('active'); });
+            startLink.classList.add('active');
+        }
+    }
+    window.addEventListener('scroll', syncTop, { passive: true });
+    syncTop();
+    if (!headings.length || !('IntersectionObserver' in window)) return;
+    var obs = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+            if (!en.isIntersecting) return;
+            links.forEach(function (a) { a.classList.remove('active'); });
+            var active = toc.querySelector('a[href="#' + en.target.id + '"]');
+            if (active) active.classList.add('active');
+        });
+    }, { rootMargin: '-80px 0px -70% 0px' });
+    headings.forEach(function (h) { obs.observe(h); });
+})();
+</script>
+</body>
+</html>

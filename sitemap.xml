@@ -553,6 +553,12 @@
         <priority>0.8</priority>
     </url>
     <url>
+        <loc>https://www.xifofly.com/blog/ux-five-layers-self-check</loc>
+        <lastmod>2026-12-15</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
         <loc>https://www.xifofly.com/blog/ecommerce-detail-order</loc>
         <lastmod>2026-12-14</lastmod>
         <changefreq>monthly</changefreq>

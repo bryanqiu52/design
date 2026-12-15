@@ -1,6 +1,22 @@
 // 自动生成，请勿手动编辑。单一数据源=blog/posts/*.md
 window.__blogIndex = [
     {
+        "slug": "ux-five-layers-self-check",
+        "fileName": "ux-five-layers-self-check.md",
+        "title": "用户体验五要素怎么用：从战略层到表现层的自检",
+        "date": "2026-12-15",
+        "category": "UI与数字产品",
+        "author": "溪风设计",
+        "cover": "images/blog/posts/ux-five-layers-self-check/cover.webp",
+        "coverAlt": "撕纸贴纸风封面，浅雾蓝灰底；右侧手撕纸大标题两行「用户／体验」「五层／自检！」，体验为深青蓝，自检与感叹号为橙；下方四张米白纸条分别写战略、范围、结构、表现并各带一个线条图标，再下方白撕纸卡带引号写着「界面做完才发现，战略从头就没定」；左侧办公桌摊着线框图与网格纸，小风站在最右边手指向标题第二行",
+        "excerpt": "五要素不是五个体验维度，而是五层设计工作：战略、范围、结构、框架、表现。上一层没定完，下一层就没有判据。这篇给每层一句自检问法，用来判断一个问题该在哪一层解决。",
+        "tags": [
+            "用户体验",
+            "交互设计",
+            "设计方法"
+        ]
+    },
+    {
         "slug": "ecommerce-detail-order",
         "fileName": "ecommerce-detail-order.md",
         "title": "电商详情页的信息顺序：先说什么，后说什么",
