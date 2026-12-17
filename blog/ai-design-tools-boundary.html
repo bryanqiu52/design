@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<base href="../"/>
+<title>AI设计工具能替到哪一步：出图、排版、交付三段拆开 - 溪风设计 XIFOFLY</title>
+<meta name="description" content="AI 能把图生成得很像，但它交不出可编辑的文件，也定不了版面的规则。把出图、排版、交付拆成三段看：前两段能插上手，第三段仍然是判断和责任，交付物清单缺一件就等于没交。"/>
+<meta name="keywords" content="AI设计工具能替到哪一步：出图、排版、交付三段拆开,工具与AI,工具边界,人的判断,交付责任,溪风设计,XIFOFLY"/>
+<meta property="og:title" content="AI设计工具能替到哪一步：出图、排版、交付三段拆开"/>
+<meta property="og:description" content="AI 能把图生成得很像，但它交不出可编辑的文件，也定不了版面的规则。把出图、排版、交付拆成三段看：前两段能插上手，第三段仍然是判断和责任，交付物清单缺一件就等于没交。"/>
+<meta property="og:type" content="article"/>
+<meta property="og:url" content="https://www.xifofly.com/blog/ai-design-tools-boundary"/>
+<meta property="og:image" content="https://www.xifofly.com/images/blog/posts/ai-design-tools-boundary/cover.webp"/>
+<meta property="og:image:alt" content="撕纸贴纸风封面，米黄底；右侧手撕纸主标两行「AI设计」「能替到哪一步」，AI 为深青蓝、设计为墨黑、能替到为墨黑、哪一步为橙并带手绘感叹号；主标下方三张米白小撕纸写着出图、排版、交付，各带一个线条图标；左侧手撕白卡带引号写着一句「省的是手，不是判断」，下面一道黄荧光划痕；桌上摊着版面样张、网格纸与铅笔，小风站在最右手指向主标"/>
+<meta property="og:site_name" content="溪风设计 XIFOFLY"/>
+<meta property="og:locale" content="zh_CN"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<link rel="canonical" href="https://www.xifofly.com/blog/ai-design-tools-boundary"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"AI设计工具能替到哪一步：出图、排版、交付三段拆开","description":"AI 能把图生成得很像，但它交不出可编辑的文件，也定不了版面的规则。把出图、排版、交付拆成三段看：前两段能插上手，第三段仍然是判断和责任，交付物清单缺一件就等于没交。","datePublished":"2026-12-17","dateModified":"2026-12-16","articleSection":"工具与AI","keywords":"工具与AI,工具边界,人的判断,交付责任","wordCount":1886,"inLanguage":"zh-CN","author":{"@type":"Person","name":"溪风设计"},"publisher":{"@type":"Organization","name":"深圳市龙华区溪风设计工作室","url":"https://www.xifofly.com"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.xifofly.com/blog/ai-design-tools-boundary"},"image":["https://www.xifofly.com/images/blog/posts/ai-design-tools-boundary/cover.webp"]}</script>
+<link href="vendor/fontawesome/css/all.min.css" rel="stylesheet"/>
+<link href="styles.css" rel="stylesheet"/>
+<link rel="icon" id="site-favicon"/>
+</head>
+<body>
+<canvas id="spark-canvas"></canvas>
+<script src="js/spark.js"></script>
+
+<div id="site-nav"></div>
+
+<article class="blog-detail" id="blogDetail">
+    <header class="blog-detail-header">
+        <div class="container">
+            <nav class="breadcrumb" aria-label="面包屑导航">
+                <a href="./">首页</a>
+                <span class="breadcrumb-sep">›</span>
+                <a href="blog">博客</a>
+                <span class="breadcrumb-sep">›</span>
+                <span class="breadcrumb-current">AI设计工具能替到哪一步：出图、排版、交付三段拆开</span>
+            </nav>
+            <span class="blog-detail-category">工具与AI</span>
+            <h1>AI设计工具能替到哪一步：出图、排版、交付三段拆开</h1>
+            <div class="blog-detail-meta">
+                <span class="blog-detail-author">
+                    <span class="author-avatar">溪</span>
+                    溪风设计
+                </span>
+                <span class="meta-dot">·</span>
+                <span class="blog-detail-date"><i class="far fa-calendar-alt"></i> 2026 - 12 17</span>
+                <span class="meta-dot">·</span>
+                <span class="blog-detail-readtime"><i class="far fa-clock"></i> 6 分钟阅读</span>
+            </div>
+            <div class="blog-detail-tags">
+                <span class="blog-tag">工具边界</span>
+                <span class="blog-tag">人的判断</span>
+                <span class="blog-tag">交付责任</span>
+            </div>
+        </div>
+    </header>
+
+    <div class="blog-detail-image" id="blog-start">
+        <img src="images/blog/posts/ai-design-tools-boundary/cover.webp" srcset="images/blog/posts/ai-design-tools-boundary/cover-800w.webp 800w, images/blog/posts/ai-design-tools-boundary/cover.webp 2356w" sizes="(max-width: 900px) 100vw, 900px" alt="撕纸贴纸风封面，米黄底；右侧手撕纸主标两行「AI设计」「能替到哪一步」，AI 为深青蓝、设计为墨黑、能替到为墨黑、哪一步为橙并带手绘感叹号；主标下方三张米白小撕纸写着出图、排版、交付，各带一个线条图标；左侧手撕白卡带引号写着一句「省的是手，不是判断」，下面一道黄荧光划痕；桌上摊着版面样张、网格纸与铅笔，小风站在最右手指向主标"
+             onerror="this.style.display='none'; let p=this.closest('.blog-detail-image'); if(p) p.classList.add('img-placeholder');">
+    </div>
+
+    <div class="container article-container">
+        <div class="blog-detail-wrapper">
+            <section class="blog-detail-content">
+<p class="blog-lead">AI设计工具不是一个按钮，是三段能力叠在一起的名字：出图、排版、交付。分开看，它替到哪一步很清楚；合起来谈，最容易得出一个错结论——机器把整篇活儿都干了。</p>
+<h2 id="blog-sec-0">混着谈，代价总会落在后面</h2>
+<p>按「出图快」去估整篇的工时，是最常见的误判。图确实几分钟就有一版，但活儿的重量不在那几分钟。</p>
+<p>第一笔代价出在交付：图进了文件包，对方要改一个字，才发现手里只有一张扁平图，没有可编辑的层，改不动只能重画。第二笔代价出在文字：图上错了一个字，不能像改文本框那样改，只能整张重来。第三笔代价出在文件本身：源文件、色彩值、字体授权少一样，东西交出去也落不了地，卡在对方那边等。</p>
+<p>这三件事在生成那一刻全看不见，通常到第三天、第三周才冒出来。</p>
+<h2 id="blog-sec-1">AI设计工具的三段能力，并不对等</h2>
+<p><img src="images/blog/posts/ai-design-tools-boundary/p1.webp" alt="三段拆开：出图是生成素材，排版是组织层级，交付是把文件、色彩与授权交到别人手里还能用" srcset="images/blog/posts/ai-design-tools-boundary/p1-800w.webp 800w, images/blog/posts/ai-design-tools-boundary/p1.webp 1600w" sizes="(max-width: 900px) 100vw, 900px"></p>
+<p>这三段不是同一类活。出图是生成，排版是组织，交付是把东西交到别人手里还能用。前两段模型能插上手，第三段几乎全在人这边。</p>
+<h3 id="blog-sec-2">出图：能替方向和质感，替不了可编辑</h3>
+<p>生成模型吐出来的是像素位图：一张图由固定数量的像素点组成，放大再放大，看到的是一个个方点。矢量图存的是路径与曲线，放大不会糊，因为它的清晰度不来自像素密度。</p>
+<p>这两件事常被混在一起。把位图交给 AI 放大，得到的是更大的位图，不是可编辑的路径——放大只重算像素，不把画面转成矢量。所以需要多尺寸复用的标识、图标、要交给别人二次编辑的图形，仍然得回到矢量那一头做。</p>
+<p>字是另一个坑。模型把字母当成形状来画，不是把文字排出来：漏一笔、多一笔都可能。图像生成的研究报告里写得很直白，文字渲染这一项不可靠，会出现缺字或多字；面向成段文字的压力测试也显示，扩散模型对长文本的一致性普遍不行。所以凡是「每个字都必须对」的地方，字就该自己排，AI 只出底图。</p>
+<p>这一段能替的是：给方向、给质感、给场景参考、一次出几版风格备选。替不了的是：要改字的图、要放大到大幅面的成品、要留层的源文件。</p>
+<h3 id="blog-sec-3">排版：能替几版参考，替不了规则</h3>
+<p>排版排的不是好不好看，是层级。谁大谁小、间距分几档、一行放多少字、窄屏怎么断——这一套是规则，不是一张稿。</p>
+<p>模型可以按一句话给出十版参考，但它们大多停在「像」的层面：层级凭感觉、断点没人管、间距不成体系。规则得人定，定完才好判断参考里哪一版值得往下做。四个层级怎么定，另有一篇拆开讲：<a href="/blog/layout-four-levels.html">版式设计的四个层级</a>。</p>
+<p>判断这一段能不能交给它，问一句就够：你要的是「再给我几个样子」，还是「一套能照着执行的规则」。前者可以，后者不行。</p>
+<h3 id="blog-sec-4">交付：基本替不了，这一段是判断和责任</h3>
+<p>交付物通常分三档：源文件（分层、可编辑）、成品文件（能印刷或能上线）、文档（规范、色彩、字体与授权）。只给一张扁平图，对方改一个字都要重画，等于没交。</p>
+<p>品牌类项目的验收表里，通常会把几件事写死：源文件格式（矢量格式）、色彩体系（印刷色与屏幕色各一套值）、字体规范（用哪款、哪些字重、没有这款字时用什么替代）、以及授权文件。字体这一项最容易漏——授权范围到哪、能不能给第三方用、缺字时怎么替，都得写在文件里，不能只在嘴上说。</p>
+<p><img src="images/blog/posts/ai-design-tools-boundary/p2.webp" alt="交付三档：源文件分层可编辑，成品文件能印刷能上线，文档写清规范、色彩与字体授权，三档缺一份就不算交完" srcset="images/blog/posts/ai-design-tools-boundary/p2-800w.webp 800w, images/blog/posts/ai-design-tools-boundary/p2.webp 1600w" sizes="(max-width: 900px) 100vw, 900px"></p>
+<p>这一段 AI 基本替不了，不是能力不够，是它不持有文件、也不承担交付责任。谁签字、谁保证印出来是这个颜色，只能是人。</p>
+<h2 id="blog-sec-5">三个问题，判断这一段该不该交给它</h2>
+<p>不必记工具清单，问三个问题就够：</p>
+<ul>
+<li><strong>这份产出后面还要不要改？</strong> 要改，就把 AI 的成品当中间稿；最后交出去的那一份必须是可编辑的。</li>
+<li><strong>画面上有没有必须逐字对的文字？</strong> 有，底图交给 AI，字自己排，别指望一次生成全对。</li>
+<li><strong>交出去要不要过印前和授权？</strong> 要，印前检查、色彩值、字体授权这三样自己留一遍，别让它们跟着图一起「生成」。</li>
+</ul>
+<p>答完这三个问题，三段各定一个验收点：</p>
+<ol>
+<li><strong>出图段</strong>：看文字有没有错、画面能不能撑到目标尺寸。</li>
+<li><strong>排版段</strong>：看层级是否成立、断点是否兜住、间距是否成体系。</li>
+<li><strong>交付段</strong>：看源文件能不能改、色彩值是否齐、字体授权是否写清。</li>
+</ol>
+<p><img src="images/blog/posts/ai-design-tools-boundary/p3.webp" alt="三段验收：出图段查文字与尺寸，排版段查层级与断点，交付段查源文件、色彩与字体授权" srcset="images/blog/posts/ai-design-tools-boundary/p3-800w.webp 800w, images/blog/posts/ai-design-tools-boundary/p3.webp 1600w" sizes="(max-width: 900px) 100vw, 900px"></p>
+<p>三段都过，才叫这篇活儿做完了。只过第一段，那只是有了一张好看的图。</p>
+<h2 id="blog-sec-6">三个常见误区</h2>
+<p><strong>把生成图当母版。</strong> 生成出来的是像素，不是路径。当母版用，等于把「以后还要改」这件事提前堵死。</p>
+<p><strong>以为排版能连规范一起省。</strong> 参考图能省草图的时间，规范省不了。层级、间距、断点这些规则，本来就该由做这版的人定下来，写成文档，下一版才有依据。</p>
+<p><strong>以为生成快就是交付快。</strong> 时间没有消失，只是从画图挪到了验收和返工。图的错字、文件的缺件、色彩的偏差，都在后面等着。</p>
+<h2 id="blog-sec-7">结论</h2>
+<p>AI设计工具能替的是手：把想法变出一版能看的东西，把参考图铺开，把重复的绘制省掉。替不了的是判断——这张图要不要改、这句话准不准、这个文件交出去别人能不能用。</p>
+<p>需求怎么写给设计才不返工，另有<a href="/blog/design-brief-checklist.html">一份清单</a>可以对照；交付时到底该收哪些东西，也可以对着<a href="/blog/brand-vi-checklist.html">品牌VI那份清单</a>逐条勾。</p>
+
+            </section>
+
+            <aside class="blog-sidebar">
+
+                <nav class="sidebar-section toc" id="blogToc">
+                    <h3><i class="fas fa-list-ul"></i> 文章目录</h3>
+                    <ul>
+                        <li class="toc-top"><a href="#blog-start">开篇</a></li>
+                        <li class="toc-h2"><a href="#blog-sec-0">混着谈，代价总会落在后面</a></li>
+                        <li class="toc-h2"><a href="#blog-sec-1">AI设计工具的三段能力，并不对等</a></li>
+                        <li class="toc-h3"><a href="#blog-sec-2">出图：能替方向和质感，替不了可编辑</a></li>
+                        <li class="toc-h3"><a href="#blog-sec-3">排版：能替几版参考，替不了规则</a></li>
+                        <li class="toc-h3"><a href="#blog-sec-4">交付：基本替不了，这一段是判断和责任</a></li>
+                        <li class="toc-h2"><a href="#blog-sec-5">三个问题，判断这一段该不该交给它</a></li>
+                        <li class="toc-h2"><a href="#blog-sec-6">三个常见误区</a></li>
+                        <li class="toc-h2"><a href="#blog-sec-7">结论</a></li>
+                    </ul>
+                </nav>
+            </aside>
+        </div>
+    </div>
+
+    <section class="blog-detail-end">
+        <div class="container">
+            <nav class="blog-pager" aria-label="上一篇 / 下一篇">
+                <a class="blog-pager-link prev" href="blog/design-brief-checklist">
+                    <span class="pager-label"><i class="fas fa-arrow-left"></i> 上一篇</span>
+                    <span class="pager-title">设计需求说不清，会让项目多走几步：一份需求清单</span>
+                </a>
+                <span class="blog-pager-link placeholder"></span>
+            </nav>
+            <div class="related-posts">
+                <h3 class="related-posts-title"><i class="fas fa-file-alt"></i> 相关文章</h3>
+                <div class="related-posts-grid">
+
+                        <a href="blog/design-brief-checklist" class="sidebar-post-item related-post">
+                            <div class="sidebar-post-image">
+                                <img src="images/blog/posts/design-brief-checklist/cover.webp" srcset="images/blog/posts/design-brief-checklist/cover-800w.webp 800w, images/blog/posts/design-brief-checklist/cover.webp 2000w" sizes="(max-width: 900px) 30vw, 280px" alt="撕纸贴纸风封面，米黄底；右侧手撕纸主标三行「设计需求」「说不清」「多走三步」，需求为墨黑、说不清为深青蓝、多走三步为橙并带手绘感叹号；主标下方四张米白小撕纸写着目标、范围、素材、验收，各带一个线条图标；左侧手撕白卡带引号写着一句「改的不是设计，是没交代的那几条」，关键词橙，下面一道黄荧光划痕；桌面上摊着需求单样张、便签与铅笔，小风站在最右手指向主标" loading="lazy">
+                            </div>
+                            <div class="sidebar-post-info">
+                                <span class="sidebar-post-category">设计生意</span>
+                                <h4>设计需求说不清，会让项目多走几步：一份需求清单</h4>
+                            </div>
+                        </a>
+
+                        <a href="blog/ux-five-layers-self-check" class="sidebar-post-item related-post">
+                            <div class="sidebar-post-image">
+                                <img src="images/blog/posts/ux-five-layers-self-check/cover.webp" srcset="images/blog/posts/ux-five-layers-self-check/cover-800w.webp 800w, images/blog/posts/ux-five-layers-self-check/cover.webp 2000w" sizes="(max-width: 900px) 30vw, 280px" alt="撕纸贴纸风封面，浅雾蓝灰底；右侧手撕纸大标题两行「用户／体验」「五层／自检！」，体验为深青蓝，自检与感叹号为橙；下方四张米白纸条分别写战略、范围、结构、表现并各带一个线条图标，再下方白撕纸卡带引号写着「界面做完才发现，战略从头就没定」；左侧办公桌摊着线框图与网格纸，小风站在最右边手指向标题第二行" loading="lazy">
+                            </div>
+                            <div class="sidebar-post-info">
+                                <span class="sidebar-post-category">UI与数字产品</span>
+                                <h4>用户体验五要素怎么用：从战略层到表现层的自检</h4>
+                            </div>
+                        </a>
+
+                        <a href="blog/ecommerce-detail-order" class="sidebar-post-item related-post">
+                            <div class="sidebar-post-image">
+                                <img src="images/blog/posts/ecommerce-detail-order/cover.webp" srcset="images/blog/posts/ecommerce-detail-order/cover-800w.webp 800w, images/blog/posts/ecommerce-detail-order/cover.webp 2000w" sizes="(max-width: 900px) 30vw, 280px" alt="撕纸贴纸风封面，左侧办公桌上摊开一卷打印的详情页长图与一部手机界面，右侧手撕纸大标题分两行「详情页／信息顺序！」，「顺序」与感叹号为橙；下方四张米白小纸条写「首屏」「比例」「证明」「顺序」，再下方撕纸白卡带引号长句为「顾客不是没耐心，是你的顺序没排对」，少年站在最右手指向标题第二行" loading="lazy">
+                            </div>
+                            <div class="sidebar-post-info">
+                                <span class="sidebar-post-category">电商视觉</span>
+                                <h4>电商详情页的信息顺序：先说什么，后说什么</h4>
+                            </div>
+                        </a>
+                </div>
+            </div>
+            <div class="blog-end-back">
+                <a href="blog" class="btn btn-outline">
+                    <i class="fas fa-arrow-left"></i> 返回博客列表
+                </a>
+            </div>
+        </div>
+    </section>
+</article>
+
+<div id="site-footer"></div>
+
+<script src="js/config.js"></script>
+<script src="js/site-ui.js"></script>
+<script src="js/seo.js"></script>
+<script src="js/spark.js"></script>
+<script>
+/* 目录点击平滑滚动 + 滚动高亮（静态页内联，无需额外文件） */
+(function () {
+    var toc = document.getElementById('blogToc');
+    if (!toc) return;
+    var links = toc.querySelectorAll('a');
+    links.forEach(function (a) {
+        a.addEventListener('click', function (e) {
+            e.preventDefault();
+            var id = a.getAttribute('href').slice(1);
+            var el = document.getElementById(id);
+            if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+    });
+    var headings = Array.prototype.slice.call(document.querySelectorAll('.blog-detail-content h2, .blog-detail-content h3'));
+    /* 顶部那条「开篇」：还没滚到第一个小标题时点亮它 */
+    var startLink = toc.querySelector('a[href="#blog-start"]');
+    var firstH = headings[0] || null;
+    function syncTop() {
+        if (!startLink) return;
+        var t = firstH ? firstH.getBoundingClientRect().top : 1e9;
+        if (t > 120) {
+            links.forEach(function (a) { a.classList.remove('active'); });
+            startLink.classList.add('active');
+        }
+    }
+    window.addEventListener('scroll', syncTop, { passive: true });
+    syncTop();
+    if (!headings.length || !('IntersectionObserver' in window)) return;
+    var obs = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+            if (!en.isIntersecting) return;
+            links.forEach(function (a) { a.classList.remove('active'); });
+            var active = toc.querySelector('a[href="#' + en.target.id + '"]');
+            if (active) active.classList.add('active');
+        });
+    }, { rootMargin: '-80px 0px -70% 0px' });
+    headings.forEach(function (h) { obs.observe(h); });
+})();
+</script>
+</body>
+</html>

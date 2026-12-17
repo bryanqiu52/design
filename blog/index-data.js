@@ -1,6 +1,22 @@
 // 自动生成，请勿手动编辑。单一数据源=blog/posts/*.md
 window.__blogIndex = [
     {
+        "slug": "ai-design-tools-boundary",
+        "fileName": "ai-design-tools-boundary.md",
+        "title": "AI设计工具能替到哪一步：出图、排版、交付三段拆开",
+        "date": "2026-12-17",
+        "category": "工具与AI",
+        "author": "溪风设计",
+        "cover": "images/blog/posts/ai-design-tools-boundary/cover.webp",
+        "coverAlt": "撕纸贴纸风封面，米黄底；右侧手撕纸主标两行「AI设计」「能替到哪一步」，AI 为深青蓝、设计为墨黑、能替到为墨黑、哪一步为橙并带手绘感叹号；主标下方三张米白小撕纸写着出图、排版、交付，各带一个线条图标；左侧手撕白卡带引号写着一句「省的是手，不是判断」，下面一道黄荧光划痕；桌上摊着版面样张、网格纸与铅笔，小风站在最右手指向主标",
+        "excerpt": "AI 能把图生成得很像，但它交不出可编辑的文件，也定不了版面的规则。把出图、排版、交付拆成三段看：前两段能插上手，第三段仍然是判断和责任，交付物清单缺一件就等于没交。",
+        "tags": [
+            "工具边界",
+            "人的判断",
+            "交付责任"
+        ]
+    },
+    {
         "slug": "design-brief-checklist",
         "fileName": "design-brief-checklist.md",
         "title": "设计需求说不清，会让项目多走几步：一份需求清单",
