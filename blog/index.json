@@ -1,5 +1,21 @@
 [
     {
+        "slug": "prepackaged-food-label-rules",
+        "fileName": "prepackaged-food-label-rules.md",
+        "title": "预包装食品标签通则管什么：一张标签必须写清哪几件事",
+        "date": "2026-12-19",
+        "category": "包装设计",
+        "author": "溪风设计",
+        "cover": "images/blog/posts/prepackaged-food-label-rules/cover.webp",
+        "coverAlt": "米黄撕纸底封面，左侧戴奶油白针织帽、系绿三角巾的小风抬手指向右侧标题，右上两行大字标签要写清、哪几件事，中间三栏米白撕纸卡分别画着包装袋、麦穗与瓶、电子秤，右下长句卡写着缺项就是不合规",
+        "excerpt": "超市货架背面那一片密密麻麻的小字，是被一份强制国标管着的：写什么、怎么写、哪些话不许说。本文把 GB 7718 的八项必标内容、四个版面分区、2025 版三处硬变化，和一份能照着核的清单放在一起。",
+        "tags": [
+            "包装",
+            "视觉系统",
+            "生产指导"
+        ]
+    },
+    {
         "slug": "logo-redesign-backlash",
         "fileName": "logo-redesign-backlash.md",
         "title": "logo改版为什么十次有八次被骂：改的是识别还是习惯",
