@@ -621,7 +621,7 @@ let __seoExtra = 0;
                 const loc = base.toLowerCase() === 'index'
                     ? SITE_URL + '/' + prefix.replace(/\/$/, '')
                     : SITE_URL + '/' + prefix + base;
-                if (!__seoSeen.has(loc)) { __seoSeen.add(loc); urls.push({ loc: loc, priority: '0.5', changefreq: 'monthly', lastmod: today }); __seoExtra++; }
+                if (!__seoSeen.has(loc)) { __seoSeen.add(loc); urls.push({ loc: loc, priority: '0.5', changefreq: 'monthly' }); __seoExtra++; }
             }
         });
     };
@@ -632,8 +632,8 @@ if (__seoExtra) console.log('sitemap：SEO 修复补录 ' + __seoExtra + ' 个�
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map(u => `    <url>
-        <loc>${esc(u.loc)}</loc>
-        <lastmod>${u.lastmod || today}</lastmod>
+        <loc>${esc(u.loc)}</loc>${u.lastmod ? `
+        <lastmod>${u.lastmod}</lastmod>` : ''}
         <changefreq>${u.changefreq}</changefreq>
         <priority>${u.priority}</priority>
     </url>`).join('\n')}
