@@ -1,6 +1,22 @@
 // 自动生成，请勿手动编辑。单一数据源=blog/posts/*.md
 window.__blogIndex = [
     {
+        "slug": "ecommerce-main-image-order",
+        "fileName": "ecommerce-main-image-order.md",
+        "title": "主图第一屏为什么决定点击：五张图的顺序",
+        "date": "2026-12-22",
+        "category": "电商视觉",
+        "author": "溪风设计",
+        "cover": "images/blog/posts/ecommerce-main-image-order/cover.webp",
+        "coverAlt": "明黄撕纸底封面，上部两块白撕纸大卡横排两行写着主图第一屏、决定有没有人点，中间一排四张米白小纸条写着认得出、对得上、凭什么、能不能信，下方桌面平铺五张白色方形空白照片卡，一条手绘细箭头从标题指到最左边那张卡",
+        "excerpt": "同一件商品的两套主图，一套有人点、一套没人点，差别常常不在拍摄，在顺序。本文把五个图位拆成五个问题，并给一套能在电脑前自己做完的排法：一张写一句话、制作顺序和排列顺序并排、逐张做缩略测试、五张缩成竖条扫一遍。",
+        "tags": [
+            "电商",
+            "视觉",
+            "转化"
+        ]
+    },
+    {
         "slug": "prepackaged-food-label-rules",
         "fileName": "prepackaged-food-label-rules.md",
         "title": "预包装食品标签通则管什么：一张标签必须写清哪几件事",
