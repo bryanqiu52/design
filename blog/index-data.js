@@ -1,6 +1,22 @@
 // 自动生成，请勿手动编辑。单一数据源=blog/posts/*.md
 window.__blogIndex = [
     {
+        "slug": "design-delivery-what-you-get",
+        "fileName": "design-delivery-what-you-get.md",
+        "title": "交付时该收到什么：源文件、规范、字体授权，三样缺一不可",
+        "date": "2026-12-24",
+        "category": "设计生意",
+        "author": "溪风设计",
+        "cover": "images/blog/posts/design-delivery-what-you-get/cover.webp",
+        "coverAlt": "纸白撕纸底封面，左中右三栏各一张米白撕纸卡，分别写着源文件、规范、授权，卡上各画一个手绘图标：分层的文件夹、带尺寸标注的标志、一页授权声明；上方两行手撕大字写着交付三样、一样都不能少，一条手绘细线把三栏串起来",
+        "excerpt": "验收时只收到一个 PDF 和一个 JPG，看着都对，用起来都不对：改不了字、放不大、拿去印还被退回来。设计能不能在别人手上继续用，取决于三样东西有没有一起交出来：能动的源文件、写死数字的规范、说得清范围的字体授权。",
+        "tags": [
+            "设计交付",
+            "设计流程",
+            "交付责任"
+        ]
+    },
+    {
         "slug": "ecommerce-main-image-order",
         "fileName": "ecommerce-main-image-order.md",
         "title": "主图第一屏为什么决定点击：五张图的顺序",
